@@ -27,7 +27,7 @@ flowchart TD
 |---|---|---|
 | 대출 실행 | 장부에 대출을 기록하고 고객에게 돈을 보냄 | [기표](/terms/booking/) |
 | 이자 계산 | 남은 원금과 날수로 이자를 구함 | [이자 계산](/terms/interest-calculation/) |
-| 돈을 받음 | 약속한 방식대로 원금과 이자를 받음 | [상환 방식](/terms/repayment-method/), [가수금](/terms/suspense-receipt/) |
+| 돈을 받음 | 약속한 방식대로 원금과 이자를 받음 | [상환 방식](/terms/repayment-method/), [가상계좌](/terms/virtual-account/), [가수금](/terms/suspense-receipt/) |
 | 만기 | 남은 돈을 모두 갚거나, 합의해 갚을 날을 미룸 | [만기 연장](/terms/maturity-extension/) |
 | 완납과 정리 | 대출을 끝내고 담보를 풀어 줌 | [완납](/terms/loan-payoff/), [근저당](/terms/floating-mortgage/) |
 

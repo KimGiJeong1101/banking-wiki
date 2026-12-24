@@ -99,3 +99,10 @@ sidebar:
 - [개인정보 보호법](/terms/personal-information-protection/): 고객을 알아볼 수 있는 정보를 모으고 쓰고 지우는 방법을 정한 법
 - [전자금융거래법](/terms/electronic-financial-transactions/): 앱, 인터넷뱅킹, 자동화기기로 하는 금융거래의 규칙과 책임을 정한 법
 - [BIS 자기자본비율](/terms/bis-ratio/): 금융회사가 손실을 자기 돈으로 얼마나 버틸 수 있는지 나타내는 비율
+
+## 대출 신청, 비용, 입금과 임시 기록
+
+- [대출모집인](/terms/loan-broker/): 금융회사와 고객을 이어 주고, 대출 신청을 돕는 사람이나 회사
+- [대출 부대비용](/terms/loan-incidental-costs/): 대출을 받거나 갚는 과정에서 원금과 이자 말고 드는 비용
+- [가상계좌](/terms/virtual-account/): 누가 보낸 돈인지 구분하려고 고객마다 다르게 준 입금용 번호
+- [가지급금](/terms/suspense-payment/): 돈은 나갔지만 어떤 항목으로 처리할지 정해지지 않아 임시로 기록해 둔 금액

@@ -39,7 +39,8 @@ flowchart TD
 
 | 법 | 무엇을 정하나 |
 |---|---|
-| 대부업법 | [이자](/terms/interest-calculation/)의 상한. 이름과 달리 저축은행 대출에도 적용 |
+| 대부업법 | [이자](/terms/interest-calculation/)의 상한. 이름과 달리 저축은행 대출에도 적용. [대출모집인](/terms/loan-broker/)의 수수료 |
+| 인지세법 | 대출 계약서에 붙는 세금([대출 부대비용](/terms/loan-incidental-costs/)) |
 | 개인채무자보호법 | [기한의 이익 상실](/terms/acceleration/) 통지, [추심](/terms/debt-collection/) 횟수, [채무조정](/terms/debt-adjustment/), [채권 매각](/terms/loan-sale/) |
 | 신용정보법 | [신용평점](/terms/credit-score/)과 고객의 권리, [연체정보 등록](/terms/delinquency-record/) |
 | 서민금융법 | [신용회복위원회 채무조정](/terms/ccrs-debt-adjustment/) |
@@ -74,6 +75,8 @@ flowchart TD
 | [청약철회](/terms/withdrawal-right/) | 14일 안 |
 | [중도상환수수료](/terms/prepayment-fee/) | 계약한 날부터 3년 안에 갚을 때만 |
 | [금리인하 요구](/terms/rate-cut-request/)에 대한 답변 | 10영업일 안 |
+| 대출 계약서의 [인지세](/terms/loan-incidental-costs/) | 5,000만 원 이하는 없음, 넘으면 금액에 따라 7만~35만 원 |
+| [대출모집인](/terms/loan-broker/)이 고객에게 받는 수수료 | 받을 수 없음 |
 
 ### 연체했을 때
 
@@ -143,6 +146,7 @@ flowchart TD
 - 업무 전체: [상호저축은행법 제11조, 제14조의2](https://www.law.go.kr/법령/상호저축은행법), [상호저축은행업감독규정 제36조, 제38조, 제44조](https://www.law.go.kr/행정규칙/상호저축은행업감독규정), [감독규정 별표 5](https://www.law.go.kr/LSW/flDownload.do?flSeq=169812717) (2026년 1월 2일 개정본), [금융소비자보호법 제17~20조, 제46조](https://www.law.go.kr/법령/금융소비자보호에관한법률), [금융실명법 제3조](https://www.law.go.kr/법령/금융실명거래및비밀보장에관한법률), [특정금융정보법 제5조의2](https://www.law.go.kr/법령/특정금융거래정보의보고및이용등에관한법률)
 - 개인정보와 전자금융: [개인정보 보호법 시행령 제39조](https://www.law.go.kr/법령/개인정보보호법시행령), [전자금융거래법 제8조](https://www.law.go.kr/법령/전자금융거래법), [같은 법 시행령 제12조](https://www.law.go.kr/법령/전자금융거래법시행령)
 - 이자 상한: [대부업법 제15조](https://www.law.go.kr/법령/대부업등의등록및금융이용자보호에관한법률), [같은 법 시행령 제9조](https://www.law.go.kr/법령/대부업등의등록및금융이용자보호에관한법률시행령)
+- 인지세와 모집인 수수료: [인지세법 제3조, 제6조](https://www.law.go.kr/법령/인지세법), [대부업법 제11조의2](https://www.law.go.kr/법령/대부업등의등록및금융이용자보호에관한법률)
 - 금리인하 요구 답변: [상호저축은행법 시행령 제10조의3](https://www.law.go.kr/법령/상호저축은행법시행령)
 - 신용평점과 보증: [신용정보법 제36조, 제36조의2, 제39조](https://www.law.go.kr/법령/신용정보의이용및보호에관한법률), [보증인보호법 제4조, 제5조, 제7조](https://www.law.go.kr/법령/보증인보호를위한특별법)
 - 연체와 추심: [개인채무자보호법 제3조, 제6~8조, 제10조, 제11조, 제16조, 제35조](https://www.law.go.kr/법령/개인금융채권의관리및개인금융채무자의보호에관한법률), [같은 법 시행령 제4조, 제7조](https://www.law.go.kr/법령/개인금융채권의관리및개인금융채무자의보호에관한법률시행령)

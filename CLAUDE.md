@@ -130,6 +130,10 @@
 | 개인정보 보호법 | personal-information-protection | 신용정보법과 구분 |
 | 전자금융거래법 | electronic-financial-transactions | |
 | BIS 자기자본비율 | bis-ratio | |
+| 대출모집인 | loan-broker | 법에서는 금융상품판매대리·중개업자 |
+| 대출 부대비용 | loan-incidental-costs | 인지세, 담보 설정 비용 등 |
+| 가상계좌 | virtual-account | |
+| 가지급금 | suspense-payment | 가수금(suspense-receipt)의 반대 |
 
 ## 확인 방법
 
