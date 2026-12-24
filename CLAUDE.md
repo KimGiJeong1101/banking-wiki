@@ -15,6 +15,7 @@
 | `loan/` | 여신: 상담부터 상환까지 |
 | `collection/` | 채권 관리: 연체부터 상각·매각까지 |
 | `deposit/` | 수신: 예금·적금, 이자, 만기·해지 |
+| `operation/` | 공통 업무: 하루 마감, 회계 기록 |
 | `regulation/` | 여러 업무에 걸친 법과 기준 |
 | `terms/` | 용어 사전. 용어 하나에 파일 하나 |
 
@@ -113,6 +114,12 @@
 | 보증인 | guarantor | |
 | 대출 금리 | loan-rate | |
 | 금리인하 요구권 | rate-cut-request | |
+| 공통 업무 | operation | 폴더 이름 |
+| 마감 | daily-closing | 은행의 하루와 마감 |
+| 영업일 | business-day | |
+| 전표 | voucher | |
+| 계정과목 | account-title | 고객 계좌(account)와 구분 |
+| 외부 연계 기관 | external-institutions | |
 
 ## 확인 방법
 

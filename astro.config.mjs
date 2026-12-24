@@ -14,6 +14,7 @@ export default defineConfig({
         { label: '여신', items: [{ autogenerate: { directory: 'loan' } }] },
         { label: '채권 관리', items: [{ autogenerate: { directory: 'collection' } }] },
         { label: '수신', items: [{ autogenerate: { directory: 'deposit' } }] },
+        { label: '공통 업무', items: [{ autogenerate: { directory: 'operation' } }] },
         { label: '법과 규제', items: [{ autogenerate: { directory: 'regulation' } }] },
         { label: '용어 사전', items: [{ autogenerate: { directory: 'terms' } }] },
       ],
