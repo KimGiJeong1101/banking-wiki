@@ -107,6 +107,7 @@
 | 예금 이자 계산 | deposit-interest | 대출 이자 계산(interest-calculation)과 구분 |
 | 중도해지 | early-termination | 예금·적금 기준 |
 | 휴면예금 | dormant-deposit | |
+| 법과 규제 한눈에 보기 | summary | `regulation/` 폴더. 다른 글의 법과 숫자를 모은 글이라, 원래 글의 수치를 고치면 함께 고침 |
 
 ## 확인 방법
 
