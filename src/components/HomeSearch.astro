@@ -1,0 +1,22 @@
+---
+// 입력은 Starlight 검색창이 받는다. 이 버튼은 그 창을 여는 큰 입구다.
+---
+
+<button type="button" class="home-search">
+	<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5 21 21"></path></svg>
+	<span>모르는 말 찾기 (예: 압류, 이자, 만기)</span>
+</button>
+
+<script>
+	document.querySelector('.home-search')?.addEventListener('click', (event) => {
+		// 이 클릭이 창까지 전달되면 검색창이 바깥을 누른 것으로 알고 바로 닫힌다
+		event.stopPropagation();
+		document.querySelector<HTMLButtonElement>('site-search button[data-open-modal]')?.click();
+	});
+</script>
+
+<style>
+	.home-search { display: flex; align-items: center; gap: 0.75rem; width: min(100%, 38rem); padding: 0.9rem 1.1rem; border: 2px solid var(--sl-color-white); border-radius: 0.5rem; background: var(--sl-color-bg); color: var(--sl-color-gray-3); font: inherit; font-size: var(--sl-text-lg); text-align: start; cursor: pointer; }
+	.home-search:hover { background: var(--highlight); color: var(--sl-color-white); }
+	svg { flex: none; color: var(--sl-color-white); }
+</style>

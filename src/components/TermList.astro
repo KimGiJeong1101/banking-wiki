@@ -1,0 +1,85 @@
+---
+import { getCollection } from 'astro:content';
+import { topics } from '../data/topics.mjs';
+
+const entries = new Map(
+	(await getCollection('docs', (e) => e.id.startsWith('terms/'))).map((e) => [e.id.slice('terms/'.length), e.data])
+);
+const listed = topics.flatMap((t) => t.terms);
+const missing = [...entries.keys()].filter((slug) => !listed.includes(slug));
+const unknown = listed.filter((slug) => !entries.has(slug));
+const repeated = listed.filter((slug, i) => listed.indexOf(slug) !== i);
+if (missing.length || unknown.length || repeated.length) {
+	throw new Error(
+		`src/data/topics.mjs를 확인하세요. 주제가 없는 용어: [${missing}] 글이 없는 용어: [${unknown}] 두 번 적힌 용어: [${repeated}]`
+	);
+}
+const key = (text: string) => text.replace(/\s/g, '').toLowerCase();
+---
+
+<term-list>
+	<label for="term-filter">용어 {listed.length}개에서 찾기</label>
+	<input id="term-filter" type="search" placeholder="용어나 뜻으로 찾기 (예: 경매)" autocomplete="off" />
+	<ul class="jump">
+		{topics.map((t) => <li><a href={`#${t.id}`} style={`--line: var(--topic-${t.id})`}>{t.label}</a></li>)}
+	</ul>
+	<p class="none" role="status" hidden>찾는 용어가 없습니다. 다른 말로 찾아보거나 위쪽의 전체 검색을 써 보세요.</p>
+	{topics.map((t) => (
+		<section style={`--line: var(--topic-${t.id})`}>
+			<h2 id={t.id}>{t.label} <span>{t.terms.length}개</span></h2>
+			<ul class="terms">
+				{t.terms.map((slug) => {
+					const { title, description } = entries.get(slug)!;
+					return (
+						<li data-key={key(`${title}${description}`)}>
+							<a href={`/terms/${slug}/`}>{title}</a>
+							<span>{description}</span>
+						</li>
+					);
+				})}
+			</ul>
+		</section>
+	))}
+</term-list>
+
+<script>
+	const list = document.querySelector('term-list');
+	const input = list?.querySelector<HTMLInputElement>('#term-filter');
+	const filter = () => {
+		const word = input!.value.replace(/\s/g, '').toLowerCase();
+		let found = 0;
+		for (const section of list!.querySelectorAll('section')) {
+			let shown = 0;
+			for (const item of section.querySelectorAll<HTMLElement>('li')) {
+				item.hidden = !item.dataset.key!.includes(word);
+				if (!item.hidden) shown++;
+			}
+			section.hidden = shown === 0;
+			found += shown;
+		}
+		list!.querySelector<HTMLElement>('.none')!.hidden = found > 0;
+		list!.querySelector<HTMLElement>('.jump')!.hidden = word !== '';
+	};
+	input?.addEventListener('input', filter);
+	// 뒤로 가기로 돌아오면 브라우저가 입력값을 되살리므로 목록도 맞춘다
+	window.addEventListener('pageshow', () => input?.value && filter());
+</script>
+
+<style>
+	term-list { display: block; }
+	[hidden] { display: none !important; }
+	label { display: block; font-weight: 600; }
+	input { width: 100%; margin-top: 0.4rem; padding: 0.75rem 1rem; border: 2px solid var(--sl-color-white); border-radius: 0.5rem; background: var(--sl-color-bg); color: var(--sl-color-white); font: inherit; }
+	input::placeholder { color: var(--sl-color-gray-3); opacity: 1; }
+	ul { list-style: none; margin: 0; padding: 0; }
+	.jump { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin-top: 0.75rem; }
+	.jump li { margin: 0; }
+	.jump a { display: inline-block; padding: 0.4rem 0; color: var(--line); font-weight: 600; }
+	h2 { margin: 2.25rem 0 0.25rem; font-size: var(--sl-text-2xl); color: var(--line); }
+	h2 span { font-size: var(--sl-text-sm); font-weight: 400; color: var(--sl-color-gray-3); }
+	.terms li { position: relative; margin: 0; padding: 0.45rem 0 0.45rem 1.9rem; line-height: 1.55; }
+	.terms li::before { content: ''; position: absolute; left: 0.35rem; top: 0; bottom: 0; width: 0.3rem; background: var(--line); }
+	.terms li::after { content: ''; position: absolute; left: 0; top: 0.75rem; width: 1rem; height: 1rem; border: 0.25rem solid var(--line); border-radius: 50%; background: var(--sl-color-bg); }
+	.terms a { display: block; font-weight: 700; color: var(--sl-color-white); }
+	.terms span { font-size: var(--sl-text-sm); color: var(--sl-color-gray-2); }
+</style>

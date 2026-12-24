@@ -18,9 +18,11 @@ npm run build
 npm run preview
 ```
 
+글꼴(IBM Plex Sans KR)은 처음 실행하거나 빌드할 때 인터넷에서 받아 사이트에 함께 넣습니다.
+
 ## 글 추가
 
-`src/content/docs/` 아래의 맞는 폴더에 `.md` 파일을 만들면 메뉴에 자동으로 나타납니다.
+`src/content/docs/` 아래의 맞는 폴더에 `.md` 파일을 만들면 메뉴에 자동으로 나타납니다. 용어 글(`terms/`)은 `src/data/topics.mjs`의 알맞은 주제에 파일 이름도 넣어야 합니다. 넣지 않으면 빌드가 실패합니다.
 
 ```md
 ---

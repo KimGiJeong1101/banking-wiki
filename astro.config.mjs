@@ -1,13 +1,31 @@
-import { defineConfig } from 'astro/config';
+import { defineConfig, fontProviders } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import mermaid from 'astro-mermaid';
+import { topics } from './src/data/topics.mjs';
 
 export default defineConfig({
+  // 빌드할 때 글꼴을 받아 사이트에 함께 넣는다. 처음 받을 때는 인터넷이 필요하다
+  fonts: [
+    {
+      provider: fontProviders.google(),
+      name: 'IBM Plex Sans KR',
+      cssVariable: '--font-plex',
+      weights: [400, 700],
+      styles: ['normal'],
+      subsets: ['korean', 'latin'],
+      fallbacks: ['Malgun Gothic', 'Apple SD Gothic Neo', 'sans-serif'],
+    },
+  ],
   integrations: [
     // mermaid 코드 블록을 Starlight의 코드 표시 기능보다 먼저 처리해야 순서도로 바뀐다
     mermaid(),
     starlight({
       title: '저축은행 업무 위키',
+      customCss: ['./src/styles/theme.css'],
+      components: {
+        Head: './src/components/Head.astro',
+        PageTitle: './src/components/PageTitle.astro',
+      },
       locales: { root: { label: '한국어', lang: 'ko' } },
       sidebar: [
         { label: '시작하기', items: [{ autogenerate: { directory: 'start' } }] },
@@ -16,7 +34,18 @@ export default defineConfig({
         { label: '수신', items: [{ autogenerate: { directory: 'deposit' } }] },
         { label: '공통 업무', items: [{ autogenerate: { directory: 'operation' } }] },
         { label: '법과 규제', items: [{ autogenerate: { directory: 'regulation' } }] },
-        { label: '용어 사전', items: [{ autogenerate: { directory: 'terms' } }] },
+        {
+          label: '용어 사전',
+          items: [
+            'terms',
+            // 접어 두어도 지금 읽는 글이 있는 주제는 Starlight가 펼쳐 준다
+            ...topics.map(({ label, terms }) => ({
+              label,
+              collapsed: true,
+              items: terms.map((slug) => `terms/${slug}`),
+            })),
+          ],
+        },
       ],
     }),
   ],

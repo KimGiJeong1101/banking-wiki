@@ -1,0 +1,74 @@
+/* 색은 노선도의 노선 색을 기준으로 정했다. --topic-<id>는 topics.mjs와 route-map.mjs의 id와 맞춘다. */
+:root {
+	--sl-font: var(--font-plex);
+	--topic-basic: #a9b6c2;
+	--topic-loan: #45cf9d;
+	--topic-collection: #ff8a76;
+	--topic-deposit: #82aeff;
+	--topic-ledger: #e0bd5a;
+	--topic-protection: #cf9cf0;
+	--highlight: #4a4120;
+	--sl-color-accent-low: #17305c;
+	--sl-color-accent: #3f7be8;
+	--sl-color-accent-high: #a9c7ff;
+	--sl-color-bg-nav: var(--sl-color-bg);
+	--sl-color-bg-sidebar: var(--sl-color-bg);
+	--sl-text-body: 1.0625rem;
+	--sl-text-h1: 2rem;
+	--sl-text-h2: 1.5rem;
+	--sl-text-h3: 1.25rem;
+}
+:root[data-theme='light'] {
+	--topic-basic: #3d4852;
+	--topic-loan: #00754f;
+	--topic-collection: #c93a27;
+	--topic-deposit: #1c5fd4;
+	--topic-ledger: #7a5b00;
+	--topic-protection: #7b3fa0;
+	--highlight: #ffe9a8;
+	--sl-color-accent-low: #dce8fd;
+	--sl-color-accent: #1c5fd4;
+	--sl-color-accent-high: #123f8f;
+	--sl-color-bg-nav: var(--sl-color-bg);
+}
+@media (min-width: 50em) {
+	:root {
+		--sl-text-h1: 2.625rem;
+		--sl-text-h2: 1.6875rem;
+		--sl-text-h3: 1.3125rem;
+	}
+}
+
+body { word-break: keep-all; overflow-wrap: anywhere; }
+h1, h2, h3 { text-wrap: balance; }
+
+/* 쉽게 말하면 상자 */
+.starlight-aside--tip {
+	--sl-color-asides-text-accent: var(--sl-color-white);
+	padding: 1rem 1.25rem;
+	border: 2px solid var(--sl-color-white);
+	border-radius: 0.5rem;
+	background: transparent;
+}
+.starlight-aside--tip .starlight-aside__icon { display: none; }
+
+.sl-markdown-content table th { background: var(--sl-color-gray-6); }
+.sl-markdown-content table :is(th, td) { padding: 0.6rem 0.75rem; }
+/* 줄무늬 배경 없이 줄만으로 구분한다 */
+.sl-markdown-content table tr:nth-child(2n) { background: transparent; }
+
+/* mermaid가 그림마다 id로 색을 지정해서 !important 없이는 바뀌지 않는다 */
+pre.mermaid .node :is(rect, polygon, path) {
+	fill: var(--sl-color-bg) !important;
+	stroke: var(--topic-loan) !important;
+	stroke-width: 2px !important;
+	filter: none !important;
+}
+pre.mermaid .node polygon { stroke: var(--topic-collection) !important; }
+pre.mermaid :is(.nodeLabel, .edgeLabel, .label, .nodeLabel p, .edgeLabel p) { color: var(--sl-color-white) !important; }
+
+/* 첫 화면 */
+[data-has-hero] .hero { display: block; padding: 1.5rem 0 1rem; text-align: start; }
+[data-has-hero] .hero :is(h1, .tagline) { margin: 0; text-align: start; }
+[data-has-hero] .hero h1 { font-size: clamp(1.9rem, 4.4vw, 2.9rem); }
+[data-has-hero] .hero .tagline { margin-top: 0.75rem; font-size: var(--sl-text-lg); }
