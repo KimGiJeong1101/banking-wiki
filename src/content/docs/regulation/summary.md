@@ -39,12 +39,13 @@ flowchart TD
 |---|---|
 | 대부업법 | [이자](/terms/interest-calculation/)의 상한. 이름과 달리 저축은행 대출에도 적용 |
 | 개인채무자보호법 | [기한의 이익 상실](/terms/acceleration/) 통지, [추심](/terms/debt-collection/) 횟수, [채무조정](/terms/debt-adjustment/), [채권 매각](/terms/loan-sale/) |
-| 신용정보법 | [신용평점](/terms/credit-score/)과 고객의 권리 |
+| 신용정보법 | [신용평점](/terms/credit-score/)과 고객의 권리, [연체정보 등록](/terms/delinquency-record/) |
+| 서민금융법 | [신용회복위원회 채무조정](/terms/ccrs-debt-adjustment/) |
 | 보증인보호법 | 호의로 선 [보증인](/terms/guarantor/)의 보호 |
-| 민법, 상법 | [근저당](/terms/floating-mortgage/), [대위변제](/terms/subrogation/), [소멸시효](/terms/statute-of-limitations/) |
+| 민법, 상법 | [근저당](/terms/floating-mortgage/), [대위변제](/terms/subrogation/), [소멸시효](/terms/statute-of-limitations/), [채무 상속](/terms/debt-inheritance/) |
 | 민사소송법, 소송촉진법 | [지급명령](/terms/payment-order/) |
 | 민사집행법 | [가압류](/terms/provisional-attachment/), 압류, [경매](/terms/auction/) |
-| 채무자회생법 | [개인회생](/terms/personal-rehabilitation/) |
+| 채무자회생법 | [개인회생](/terms/personal-rehabilitation/), [개인파산](/terms/personal-bankruptcy/) |
 
 ### 수신
 
@@ -78,6 +79,9 @@ flowchart TD
 | [채무조정](/terms/debt-adjustment/) 요청 | 원금 3,000만 원 미만 개인 |
 | 상실 뒤 [연체이자](/terms/late-interest/) 제한 | 원금 5,000만 원 미만 개인 |
 | [추심](/terms/debt-collection/) 연락 | 채권마다 7일에 7회까지 |
+| [연체정보 등록](/terms/delinquency-record/) 전 통지 | 정보를 넘기기 5영업일 전까지 |
+| [신용회복위원회 채무조정](/terms/ccrs-debt-adjustment/) 신청 | 빚 15억 원 이하(담보 없는 빚 5억 원, 담보 있는 빚 10억 원) |
+| [한정승인과 상속포기](/terms/debt-inheritance/) | 상속이 시작된 것을 안 날부터 3개월 안 |
 
 ### 법적 절차
 
@@ -132,7 +136,8 @@ flowchart TD
 - 금리인하 요구 답변: [상호저축은행법 시행령 제10조의3](https://www.law.go.kr/법령/상호저축은행법시행령)
 - 신용평점과 보증: [신용정보법 제36조, 제36조의2, 제39조](https://www.law.go.kr/법령/신용정보의이용및보호에관한법률), [보증인보호법 제4조, 제5조, 제7조](https://www.law.go.kr/법령/보증인보호를위한특별법)
 - 연체와 추심: [개인채무자보호법 제3조, 제6~8조, 제10조, 제11조, 제16조, 제35조](https://www.law.go.kr/법령/개인금융채권의관리및개인금융채무자의보호에관한법률), [같은 법 시행령 제4조, 제7조](https://www.law.go.kr/법령/개인금융채권의관리및개인금융채무자의보호에관한법률시행령)
-- 담보, 소멸시효, 장부 보관: [민법 제162조, 제165조, 제357조, 제481조](https://www.law.go.kr/법령/민법), [상법 제33조, 제64조](https://www.law.go.kr/법령/상법)
+- 연체정보, 신용회복위원회: [신용정보법 시행령 제30조의3](https://www.law.go.kr/법령/신용정보의이용및보호에관한법률시행령), 신용회복위원회의 [채무조정 제도 비교](https://www.ccrs.or.kr/cms/com/index.do?MENU_ID=490)
+- 담보, 소멸시효, 상속, 장부 보관: [민법 제162조, 제165조, 제357조, 제481조, 제1019조](https://www.law.go.kr/법령/민법), [상법 제33조, 제64조](https://www.law.go.kr/법령/상법)
 - 법적 절차: [민사소송법 제470조, 제474조](https://www.law.go.kr/법령/민사소송법), [소송촉진법 제20조의2](https://www.law.go.kr/법령/소송촉진등에관한특례법), [민사집행법 제246조, 제264조, 제276조](https://www.law.go.kr/법령/민사집행법), [같은 법 시행령 제3조](https://www.law.go.kr/법령/민사집행법시행령), [채무자회생법 제600조](https://www.law.go.kr/법령/채무자회생및파산에관한법률)
 - 예금: [예금자보호법 시행령 제18조](https://www.law.go.kr/법령/예금자보호법시행령), [통신사기피해환급법 제2조의6, 제4조](https://www.law.go.kr/법령/통신사기피해환급법), [소득세법 제129조](https://www.law.go.kr/법령/소득세법), [지방세법 제103조의13](https://www.law.go.kr/법령/지방세법), [서민금융법 제40조, 제44조, 제45조](https://www.law.go.kr/법령/서민의금융생활지원에관한법률), [같은 법 시행령 제41조](https://www.law.go.kr/법령/서민의금융생활지원에관한법률시행령)
 - 법의 층 구분, 부칙 설명과 회사마다 다른 것은 일반적인 설명입니다.

@@ -80,3 +80,10 @@ sidebar:
 - [전표](/terms/voucher/): 거래 하나를 장부에 적기 위해 날짜, 금액, 항목을 정리한 기록
 - [계정과목](/terms/account-title/): 장부에서 돈의 성격을 구분하려고 붙인 항목의 이름
 - [외부 연계 기관](/terms/external-institutions/): 저축은행이 정보나 돈을 주고받는 바깥 기관
+
+## 연체 기록과 빚 정리
+
+- [연체정보 등록](/terms/delinquency-record/): 연체 사실이 여러 금융회사가 함께 보는 기록에 올라가는 일
+- [신용회복위원회 채무조정](/terms/ccrs-debt-adjustment/): 여러 금융회사에 진 빚을 신용회복위원회가 한꺼번에 조정해 주는 제도
+- [개인파산](/terms/personal-bankruptcy/): 빚을 갚을 수 없는 사람의 재산을 법원이 정리하고 남은 빚을 면제해 줄지 정하는 제도
+- [채무 상속](/terms/debt-inheritance/): 고객이 사망했을 때 남은 빚이 가족에게 넘어가는 일

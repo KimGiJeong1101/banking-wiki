@@ -120,6 +120,10 @@
 | 전표 | voucher | |
 | 계정과목 | account-title | 고객 계좌(account)와 구분 |
 | 외부 연계 기관 | external-institutions | |
+| 연체정보 등록 | delinquency-record | |
+| 신용회복위원회 채무조정 | ccrs-debt-adjustment | 금융회사가 직접 하는 채무조정(debt-adjustment)과 구분 |
+| 개인파산 | personal-bankruptcy | |
+| 채무 상속 | debt-inheritance | 예금 상속과 구분 |
 
 ## 확인 방법
 
