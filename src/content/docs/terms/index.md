@@ -106,3 +106,10 @@ sidebar:
 - [대출 부대비용](/terms/loan-incidental-costs/): 대출을 받거나 갚는 과정에서 원금과 이자 말고 드는 비용
 - [가상계좌](/terms/virtual-account/): 누가 보낸 돈인지 구분하려고 고객마다 다르게 준 입금용 번호
 - [가지급금](/terms/suspense-payment/): 돈은 나갔지만 어떤 항목으로 처리할지 정해지지 않아 임시로 기록해 둔 금액
+
+## 거래의 비밀과 금융사고
+
+- [금융거래 비밀보장](/terms/financial-secrecy/): 고객의 동의 없이 예금 같은 거래 내용을 남에게 알려 주지 못하게 하는 원칙
+- [의심거래·고액현금거래 보고](/terms/suspicious-transaction-report/): 자금세탁이 의심되거나 큰 현금이 오간 거래를 금융정보분석원에 알리는 일
+- [착오송금](/terms/mistaken-transfer/): 계좌번호 등을 잘못 입력해 엉뚱한 사람에게 돈을 보낸 일
+- [보이스피싱 피해구제](/terms/phishing-relief/): 보이스피싱에 쓰인 계좌를 멈추고 남은 돈을 피해자에게 돌려주는 절차

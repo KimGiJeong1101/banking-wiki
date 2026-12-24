@@ -134,6 +134,10 @@
 | 대출 부대비용 | loan-incidental-costs | 인지세, 담보 설정 비용 등 |
 | 가상계좌 | virtual-account | |
 | 가지급금 | suspense-payment | 가수금(suspense-receipt)의 반대 |
+| 금융거래 비밀보장 | financial-secrecy | 개인정보 보호법과 구분 |
+| 의심거래·고액현금거래 보고 | suspicious-transaction-report | STR과 CTR을 한 글에서 다룸 |
+| 착오송금 | mistaken-transfer | |
+| 보이스피싱 피해구제 | phishing-relief | 법에서는 전기통신금융사기 |
 
 ## 확인 방법
 
