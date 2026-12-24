@@ -31,7 +31,7 @@ sidebar:
 
 ## 관련 업무
 
-[대출 심사 흐름](/loan/screening/), [LTV](/terms/ltv/), [연체부터 회수까지의 흐름](/collection/recovery/)
+[대출 심사 흐름](/loan/screening/), [LTV](/terms/ltv/), [연체부터 회수까지의 흐름](/collection/recovery/), [경매](/terms/auction/)
 
 ## 출처와 확인 상태
 

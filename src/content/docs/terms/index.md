@@ -52,3 +52,10 @@ sidebar:
 - [개인회생](/terms/personal-rehabilitation/): 법원을 통해 일정 기간 갚으면 남은 빚을 면제받을 수 있는 제도
 - [상각](/terms/write-off/): 회수하기 어려운 대출을 장부의 자산에서 지우는 일
 - [채권 매각](/terms/loan-sale/): 대출을 돌려받을 권리를 다른 회사에 파는 일
+
+## 법적 절차
+
+- [지급명령](/terms/payment-order/): 재판을 열지 않고 서류만으로 돈을 갚으라고 법원이 명령하는 절차
+- [가압류](/terms/provisional-attachment/): 판결을 받기 전에 고객의 재산을 임시로 묶어 두는 일
+- [경매](/terms/auction/): 법원이 고객의 부동산을 팔아 빚을 갚게 하는 절차
+- [소멸시효](/terms/statute-of-limitations/): 받을 권리를 오랫동안 쓰지 않으면 그 권리가 없어지는 제도

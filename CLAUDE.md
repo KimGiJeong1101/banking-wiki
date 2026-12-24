@@ -97,6 +97,11 @@
 | 개인회생 | personal-rehabilitation | |
 | 상각 | write-off | |
 | 채권 매각 | loan-sale | 법에서는 채권 양도 |
+| 법적 절차 | legal-procedure | 법원을 통한 회수 |
+| 지급명령 | payment-order | 법에서는 독촉절차 |
+| 가압류 | provisional-attachment | 압류(attachment)와 구분 |
+| 경매 | auction | 부동산 경매만 다룸 |
+| 소멸시효 | statute-of-limitations | |
 
 ## 확인 방법
 
