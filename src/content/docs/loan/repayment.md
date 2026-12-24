@@ -29,7 +29,7 @@ flowchart TD
 | 이자 계산 | 남은 원금과 날수로 이자를 구함 | [이자 계산](/terms/interest-calculation/) |
 | 돈을 받음 | 약속한 방식대로 원금과 이자를 받음 | [상환 방식](/terms/repayment-method/), [가상계좌](/terms/virtual-account/), [가수금](/terms/suspense-receipt/) |
 | 만기 | 남은 돈을 모두 갚거나, 합의해 갚을 날을 미룸 | [만기 연장](/terms/maturity-extension/) |
-| 완납과 정리 | 대출을 끝내고 담보를 풀어 줌 | [완납](/terms/loan-payoff/), [근저당](/terms/floating-mortgage/) |
+| 완납과 정리 | 대출을 끝내고 담보를 풀어 줌 | [완납](/terms/loan-payoff/), [근저당](/terms/floating-mortgage/), [금융 증명서 발급](/terms/certificate-issuance/) |
 
 만기 전에도 고객이 원하면 일부나 전부를 먼저 갚을 수 있습니다. 이때 [중도상환수수료](/terms/prepayment-fee/)가 붙을 수 있습니다. 다른 대출로 갈아타는 [대환](/terms/refinancing/)도 기존 대출 쪽에서 보면 모두 갚고 끝나는 일입니다.
 
@@ -49,7 +49,7 @@ flowchart TD
 
 ## 함께 알아 둘 규칙
 
-받은 돈이 갚을 금액보다 적을 때는 무엇부터 갚은 것으로 볼지 정해야 합니다. 민법의 기본 순서는 비용, 이자, 원금입니다.
+받은 돈이 갚을 금액보다 적을 때는 무엇부터 갚은 것으로 볼지 정해야 합니다. 이를 [변제충당](/terms/payment-application/)이라고 합니다. 민법의 기본 순서는 비용, 이자, 원금입니다.
 
 예를 들어 비용 1만 원, 이자 9만 원, 원금 100만 원을 갚아야 하는데 50만 원만 들어왔다면 비용 1만 원과 이자 9만 원을 먼저 채우고, 남은 40만 원으로 원금을 갚습니다. 이자부터 채우기 때문에 원금은 생각보다 적게 줄어듭니다. 약정에서 순서를 다르게 정할 수도 있습니다.
 

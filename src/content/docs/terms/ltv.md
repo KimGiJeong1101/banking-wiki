@@ -36,7 +36,7 @@ LTV = 대출 금액 ÷ 담보 가치 × 100
 
 ## 관련 업무
 
-[대출 심사 흐름](/loan/screening/)
+[담보 평가](/terms/collateral-valuation/), [대출 심사 흐름](/loan/screening/)
 
 ## 출처와 확인 상태
 

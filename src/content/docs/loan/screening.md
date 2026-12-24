@@ -34,10 +34,11 @@ flowchart TD
 
 ## 심사에서 보는 것
 
-1. 갚을 능력: 소득에 비해 빚 부담이 큰지 봅니다. 대표 지표가 [DSR](/terms/dsr/)입니다.
+1. 갚을 능력: 소득에 비해 빚 부담이 큰지 봅니다. 대표 지표가 [DSR](/terms/dsr/)입니다. 먼저 서류 등으로 [소득을 확인](/terms/income-verification/)합니다.
 2. 갚아 온 기록: [신용평점](/terms/credit-score/)과 과거 연체를 봅니다.
-3. 담보: 못 갚을 때 회수할 재산이 충분한지 봅니다. 대표 지표가 [LTV](/terms/ltv/)입니다.
+3. 담보: 못 갚을 때 회수할 재산이 충분한지 봅니다. [담보를 평가](/terms/collateral-valuation/)해 값을 정합니다. 대표 지표가 [LTV](/terms/ltv/)입니다.
 4. 용도: 빌린 돈을 어디에 쓰는지 봅니다.
+5. 법에서 정한 상한: 한 고객에게 이미 빌려준 돈까지 더해 [신용공여 한도](/terms/credit-limit/)를 넘지 않는지 봅니다.
 
 감독규정도 저축은행이 여신 업무를 할 때 신용위험과 상환 능력을 분석하고, 차입 목적·규모·상환 기간을 심사하며, 목적 외 사용을 막을 대책과 실행 이후의 점검을 갖추도록 정하고 있습니다.
 
@@ -48,10 +49,10 @@ flowchart TD
 단계마다 함께 나오는 용어입니다.
 
 - 상담: [대출모집인](/terms/loan-broker/)
-- 신청과 심사: [적합성·적정성 원칙](/terms/suitability/), [실명확인과 고객확인](/terms/customer-verification/)
-- 약정: [대출 금리](/terms/loan-rate/), [상환 방식](/terms/repayment-method/), [근저당](/terms/floating-mortgage/), [보증인](/terms/guarantor/), [대출 부대비용](/terms/loan-incidental-costs/), [약관](/terms/terms-and-conditions/), [대리인 거래](/terms/agent-transaction/)
+- 신청과 심사: [보증부대출](/terms/guaranteed-loan/), [적합성·적정성 원칙](/terms/suitability/), [실명확인과 고객확인](/terms/customer-verification/)
+- 약정: [대출 금리](/terms/loan-rate/), [상환 방식](/terms/repayment-method/), [근저당](/terms/floating-mortgage/), [질권](/terms/pledge/), [보증인](/terms/guarantor/), [대출 부대비용](/terms/loan-incidental-costs/), [약관](/terms/terms-and-conditions/), [대리인 거래](/terms/agent-transaction/)
 - 실행: [기표](/terms/booking/), [대환](/terms/refinancing/)
-- 실행 이후([대출 실행부터 만기까지](/loan/repayment/)): [청약철회권](/terms/withdrawal-right/), [중도상환수수료](/terms/prepayment-fee/)
+- 실행 이후([대출 실행부터 만기까지](/loan/repayment/)): [청약철회권](/terms/withdrawal-right/), [중도상환수수료](/terms/prepayment-fee/), [위법계약해지권](/terms/illegal-contract-termination/)
 
 ## 회사마다 다른 것
 

@@ -32,7 +32,7 @@ sidebar:
 
 ## 관련 업무
 
-[연체부터 회수까지의 흐름](/collection/recovery/)
+[연체율](/terms/delinquency-rate/), [연체부터 회수까지의 흐름](/collection/recovery/)
 
 ## 출처와 확인 상태
 

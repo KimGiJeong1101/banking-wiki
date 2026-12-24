@@ -27,13 +27,13 @@ flowchart TD
 | 단계 | 하는 일 | 관련 용어 |
 |---|---|---|
 | 연체 발생 | 갚기로 한 날에 돈이 들어오지 않음 | [연체](/terms/delinquency/) |
-| 안내와 추심 | 연체 사실을 알리고 상환을 요청 | [추심](/terms/debt-collection/), [연체정보 등록](/terms/delinquency-record/) |
+| 안내와 추심 | 연체 사실을 알리고 상환을 요청 | [추심](/terms/debt-collection/), [추심 위탁](/terms/collection-outsourcing/), [연체정보 등록](/terms/delinquency-record/) |
 | 채무조정 | 갚을 수 있도록 기간이나 금액을 바꿈 | [채무조정](/terms/debt-adjustment/), [신용회복위원회 채무조정](/terms/ccrs-debt-adjustment/) |
 | 기한의 이익 상실 | 남은 빚 전부를 바로 갚아야 하는 상태가 됨 | [기한의 이익 상실](/terms/acceleration/) |
 | 담보·보증·법적 절차 | 담보를 팔거나, 보증기관에 청구하거나, 법원 절차를 이용 | [근저당](/terms/floating-mortgage/), [대위변제](/terms/subrogation/), [경매](/terms/auction/) |
-| 상각·매각 | 장부에서 지우거나 다른 회사에 채권을 팖 | [상각](/terms/write-off/), [채권 매각](/terms/loan-sale/) |
+| 상각·매각 | 장부에서 지우거나 다른 회사에 채권을 팖 | [상각](/terms/write-off/), [채권 매각](/terms/loan-sale/), [특수채권과 소각](/terms/written-off-loan/) |
 
-회수 업무와 별도로, 연체가 길어지면 [자산건전성 분류](/terms/asset-soundness/)가 나빠지고 [대손충당금](/terms/loan-loss-provision/)도 더 쌓아야 합니다.
+회수 업무와 별도로, 연체가 길어지면 [자산건전성 분류](/terms/asset-soundness/)가 나빠지고 [대손충당금](/terms/loan-loss-provision/)도 더 쌓아야 합니다. 회사 전체의 상태는 [연체율](/terms/delinquency-rate/)로 봅니다.
 
 ## 예시
 
@@ -51,6 +51,7 @@ flowchart TD
 - 고객이 [개인회생](/terms/personal-rehabilitation/)을 신청해 법원이 절차를 시작하기로 결정하면, 채권자목록에 적힌 채권은 추심할 수 없습니다.
 - 고객이 [개인파산](/terms/personal-bankruptcy/)으로 면책을 받으면 남은 빚을 갚으라고 할 수 없습니다. 담보와 보증인에 대한 권리는 남습니다.
 - 고객이 사망하면 누가 [빚을 상속](/terms/debt-inheritance/)하는지 확정될 때까지 추심할 수 없습니다.
+- 이런 고객의 대출은 [사고관리](/terms/loan-incident/) 대상으로 따로 표시해, 추심이 계속되거나 신고 기한을 놓치지 않게 합니다.
 
 ## 회사마다 다른 것
 
@@ -69,4 +70,4 @@ flowchart TD
 - 개인파산과 상속: [개인파산](/terms/personal-bankruptcy/), [채무 상속](/terms/debt-inheritance/) 글의 출처를 보세요.
 - 단계 구분과 회사마다 다른 것은 일반적인 설명입니다.
 
-검색어: 연체 관리, 회수, 채권 회수, 추심, 경매, 법적 절차, 지급명령, 상각, 매각
+검색어: 연체 관리, 회수, 채권 회수, 추심, 경매, 법적 절차, 지급명령, 상각, 매각, 사고관리, 위임, 특수채권

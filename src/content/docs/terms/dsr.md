@@ -37,7 +37,7 @@ DSR = 1년 동안 갚을 금융 부채 원리금 ÷ 연 소득 × 100
 
 ## 관련 업무
 
-[대출 심사 흐름](/loan/screening/)
+[소득 확인](/terms/income-verification/), [대출 심사 흐름](/loan/screening/)
 
 ## 출처와 확인 상태
 

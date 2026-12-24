@@ -152,6 +152,21 @@
 | 약관 | terms-and-conditions | 고객별 조건을 정하는 약정과 구분 |
 | 자기앞수표와 부도 | cashiers-check | 어음의 부도도 함께 다룸 |
 | 적수 | accumulated-balance | 날마다의 잔액을 더한 값 |
+| 보증부대출 | guaranteed-loan | 보증인(guarantor)과 구분 |
+| 소득 확인 | income-verification | |
+| 담보 평가 | collateral-valuation | |
+| 질권 | pledge | |
+| 변제충당 | payment-application | |
+| 어음할인과 표지어음 | bill-discount | |
+| 사고관리(채권) | loan-incident | 분실·도난 신고(loss-report)와 구분 |
+| 추심 위탁 | collection-outsourcing | 맡은 회사를 위임사, 신용정보사라고도 부름 |
+| 특수채권과 소각 | written-off-loan | 상각(write-off)과 구분 |
+| 연체율 | delinquency-rate | |
+| 신용공여 한도 | credit-limit | 고객의 대출 한도와 구분 |
+| 민원 처리 | complaint-handling | |
+| 분실·도난 신고 | loss-report | 현장에서는 사고신고라고도 부름 |
+| 위법계약해지권 | illegal-contract-termination | 청약철회권(withdrawal-right)과 구분 |
+| 금융 증명서 발급 | certificate-issuance | |
 
 ## 확인 방법
 

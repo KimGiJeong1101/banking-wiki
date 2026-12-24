@@ -35,6 +35,12 @@ export const topics = [
       'loan-broker', // 대출모집인
       'loan-incidental-costs', // 대출 부대비용
       'virtual-account', // 가상계좌
+      'guaranteed-loan', // 보증부대출
+      'income-verification', // 소득 확인
+      'collateral-valuation', // 담보 평가
+      'pledge', // 질권
+      'payment-application', // 변제충당
+      'bill-discount', // 어음할인과 표지어음
     ],
   },
   {
@@ -57,6 +63,9 @@ export const topics = [
       'ccrs-debt-adjustment', // 신용회복위원회 채무조정
       'personal-bankruptcy', // 개인파산
       'debt-inheritance', // 채무 상속
+      'loan-incident', // 사고관리(채권)
+      'collection-outsourcing', // 추심 위탁
+      'written-off-loan', // 특수채권과 소각
     ],
   },
   {
@@ -88,6 +97,8 @@ export const topics = [
       'bis-ratio', // BIS 자기자본비율
       'suspense-payment', // 가지급금
       'accumulated-balance', // 적수
+      'delinquency-rate', // 연체율
+      'credit-limit', // 신용공여 한도
     ],
   },
   {
@@ -104,6 +115,10 @@ export const topics = [
       'phishing-relief', // 보이스피싱 피해구제
       'agent-transaction', // 대리인 거래
       'terms-and-conditions', // 약관
+      'complaint-handling', // 민원 처리
+      'loss-report', // 분실·도난 신고
+      'illegal-contract-termination', // 위법계약해지권
+      'certificate-issuance', // 금융 증명서 발급
     ],
   },
 ];
