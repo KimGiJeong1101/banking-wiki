@@ -23,7 +23,7 @@ const rows = [
 
 <div class="route-map">
 	<svg viewBox="0 0 1180 420" role="group" aria-label="수신, 여신, 채권 관리 업무가 이어지는 노선도">
-		<g fill="none" stroke-width="12" stroke-linecap="round">
+		<g fill="none" stroke-width="8" stroke-linecap="round">
 			<path d={`M${START} 90H${END}`} stroke="var(--topic-deposit)"></path>
 			<path d={`M${START} 225H${END}`} stroke="var(--topic-loan)"></path>
 			<path d={`M${FORK} 225C480 225 470 360 530 360H${END}`} stroke="var(--topic-collection)"></path>
@@ -59,17 +59,17 @@ const rows = [
 	.name { font-size: 22px; font-weight: 700; }
 	.note { font-size: 15px; font-weight: 400; fill: var(--sl-color-gray-3); }
 	.link { stroke: var(--sl-color-gray-4); stroke-width: 4; stroke-dasharray: 2 10; }
-	circle { fill: var(--sl-color-bg); stroke-width: 6; }
+	circle { fill: var(--sl-color-bg); stroke-width: 5; }
 	.station:hover circle, .station:focus-visible circle { fill: var(--highlight); }
 	.station:hover text, .station:focus-visible text { text-decoration: underline; }
 	h2 { margin: 1.5rem 0 0.25rem; font-size: var(--sl-text-xl); color: var(--line); }
 	h2 span { font-size: var(--sl-text-sm); font-weight: 400; color: var(--sl-color-gray-3); }
 	ol { list-style: none; margin: 0; padding: 0; }
 	li { position: relative; margin: 0; padding: 0.35rem 0 0.35rem 2.1rem; }
-	li::before { content: ''; position: absolute; left: 0.5rem; top: 0; bottom: 0; width: 0.4rem; background: var(--line); }
+	li::before { content: ''; position: absolute; left: 0.575rem; top: 0; bottom: 0; width: 0.25rem; background: var(--line); }
 	li:first-child::before { top: 50%; }
 	li:last-child::before { bottom: 50%; }
-	li::after { content: ''; position: absolute; left: 0.15rem; top: calc(50% - 0.55rem); width: 1.1rem; height: 1.1rem; border: 0.25rem solid var(--line); border-radius: 50%; background: var(--sl-color-bg); }
+	li::after { content: ''; position: absolute; left: 0.15rem; top: calc(50% - 0.55rem); width: 1.1rem; height: 1.1rem; border: 0.2rem solid var(--line); border-radius: 50%; background: var(--sl-color-bg); }
 	li a { display: block; padding: 0.2rem 0; font-weight: 600; color: var(--sl-color-white); text-decoration: none; }
 	@media (min-width: 50em) {
 		svg { display: block; }

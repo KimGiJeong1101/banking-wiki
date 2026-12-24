@@ -8,15 +8,17 @@
 	--topic-ledger: #e0bd5a;
 	--topic-protection: #cf9cf0;
 	--highlight: #4a4120;
+	--surface: #1f2329;
+	--rule: #343a42;
 	--sl-color-accent-low: #17305c;
 	--sl-color-accent: #3f7be8;
 	--sl-color-accent-high: #a9c7ff;
 	--sl-color-bg-nav: var(--sl-color-bg);
 	--sl-color-bg-sidebar: var(--sl-color-bg);
 	--sl-text-body: 1.0625rem;
-	--sl-text-h1: 2rem;
-	--sl-text-h2: 1.5rem;
-	--sl-text-h3: 1.25rem;
+	--sl-text-h1: 1.875rem;
+	--sl-text-h2: 1.375rem;
+	--sl-text-h3: 1.125rem;
 }
 :root[data-theme='light'] {
 	--topic-basic: #3d4852;
@@ -26,6 +28,8 @@
 	--topic-ledger: #7a5b00;
 	--topic-protection: #7b3fa0;
 	--highlight: #ffe9a8;
+	--surface: #f5f7fa;
+	--rule: #dfe3e8;
 	--sl-color-accent-low: #dce8fd;
 	--sl-color-accent: #1c5fd4;
 	--sl-color-accent-high: #123f8f;
@@ -33,9 +37,9 @@
 }
 @media (min-width: 50em) {
 	:root {
-		--sl-text-h1: 2.625rem;
-		--sl-text-h2: 1.6875rem;
-		--sl-text-h3: 1.3125rem;
+		--sl-text-h1: 2.25rem;
+		--sl-text-h2: 1.5rem;
+		--sl-text-h3: 1.1875rem;
 	}
 }
 
@@ -44,31 +48,64 @@ h1, h2, h3 { text-wrap: balance; }
 
 /* 쉽게 말하면 상자 */
 .starlight-aside--tip {
-	--sl-color-asides-text-accent: var(--sl-color-white);
+	--sl-color-asides-text-accent: var(--sl-color-accent-high);
 	padding: 1rem 1.25rem;
-	border: 2px solid var(--sl-color-white);
-	border-radius: 0.5rem;
-	background: transparent;
+	border: 0;
+	border-radius: 0.625rem;
+	background: color-mix(in srgb, var(--sl-color-accent-low) 55%, var(--sl-color-bg));
 }
 .starlight-aside--tip .starlight-aside__icon { display: none; }
 
-.sl-markdown-content table th { background: var(--sl-color-gray-6); }
-.sl-markdown-content table :is(th, td) { padding: 0.6rem 0.75rem; }
+/* 제목 위는 넓게, 아래는 좁게 띄워 어느 내용의 제목인지 보이게 한다 */
+.sl-markdown-content :not(a, strong, em, del, span, input, code, br) + .sl-heading-wrapper.level-h2 { margin-top: 3rem; }
+.sl-markdown-content :not(a, strong, em, del, span, input, code, br) + .sl-heading-wrapper.level-h3 { margin-top: 1.75rem; }
+
+.sl-markdown-content a:not(:where(.not-content *)) {
+	text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.22em;
+}
+.sl-markdown-content a:not(:where(.not-content *)):hover { text-decoration-color: currentColor; }
+
+/* anywhere를 쓰면 표가 좁은 칸의 낱말을 글자 단위로 끊는다 */
+.sl-markdown-content table { overflow-wrap: break-word; }
+.sl-markdown-content table th { background: var(--surface); font-size: var(--sl-text-sm); }
+.sl-markdown-content table :is(th, td) { padding: 0.65rem 0.75rem; border-bottom: 1px solid var(--rule); }
 /* 줄무늬 배경 없이 줄만으로 구분한다 */
 .sl-markdown-content table tr:nth-child(2n) { background: transparent; }
 
+/* 출처와 검색어는 필요할 때만 보는 내용이라 본문보다 작게 보여 준다 */
+.sl-heading-wrapper:has(> #출처와-확인-상태) ~ * { font-size: var(--sl-text-sm); color: var(--sl-color-gray-3); }
+
+/* 왼쪽 메뉴 */
+nav.sidebar a[aria-current='page'],
+nav.sidebar a[aria-current='page']:is(:hover, :focus) {
+	background: var(--sl-color-accent-low);
+	color: var(--sl-color-accent-high);
+}
+
+/* 용어 사전 안의 주제 이름은 위쪽 메뉴보다 한 단계 작게 */
+nav.sidebar details details summary .large { font-size: var(--sl-text-sm); }
+
+.pagination-links .link-title { font-size: var(--sl-text-lg); }
+
+pre.mermaid { background: var(--surface) !important; }
 /* mermaid가 그림마다 id로 색을 지정해서 !important 없이는 바뀌지 않는다 */
 pre.mermaid .node :is(rect, polygon, path) {
 	fill: var(--sl-color-bg) !important;
 	stroke: var(--topic-loan) !important;
-	stroke-width: 2px !important;
+	stroke-width: 1.5px !important;
+	rx: 6px;
 	filter: none !important;
 }
 pre.mermaid .node polygon { stroke: var(--topic-collection) !important; }
 pre.mermaid :is(.nodeLabel, .edgeLabel, .label, .nodeLabel p, .edgeLabel p) { color: var(--sl-color-white) !important; }
 
+pre.mermaid :is(.edgeLabel, .edgeLabel p, .labelBkg) { background: var(--surface) !important; }
+
 /* 첫 화면 */
 [data-has-hero] .hero { display: block; padding: 1.5rem 0 1rem; text-align: start; }
+[data-has-hero] .hero :is(.stack, .copy) { align-items: flex-start; }
 [data-has-hero] .hero :is(h1, .tagline) { margin: 0; text-align: start; }
-[data-has-hero] .hero h1 { font-size: clamp(1.9rem, 4.4vw, 2.9rem); }
+[data-has-hero] .hero h1 { font-size: clamp(1.75rem, 4vw, 2.5rem); }
 [data-has-hero] .hero .tagline { margin-top: 0.75rem; font-size: var(--sl-text-lg); }

@@ -31,10 +31,12 @@ const topic = topics.find((t) => t.terms.some((slug) => id === `terms/${slug}`))
 <style>
 	.position p { margin: 0; font-size: var(--sl-text-sm); }
 	.position strong, .topic a { color: var(--line); }
+	.topic a { text-decoration: none; }
+	.topic a:hover { text-decoration: underline; }
 	.topic { margin: 0; font-size: var(--sl-text-sm); font-weight: 600; }
 	.position ol { display: flex; list-style: none; margin: 0.75rem 0 0; padding: 0; }
 	.position li { position: relative; flex: 1 1 0; min-width: 0; padding: 1.75rem 0.15rem 0; text-align: center; font-size: var(--sl-text-xs); line-height: 1.35; word-break: keep-all; }
-	.position li::before { content: ''; position: absolute; top: 0.5rem; inset-inline: 0; height: 0.375rem; background: var(--line); }
+	.position li::before { content: ''; position: absolute; top: 0.5625rem; inset-inline: 0; height: 0.25rem; background: var(--line); }
 	.position li:first-child::before { inset-inline-start: 50%; }
 	.position li:last-child::before { inset-inline-end: 50%; }
 	.position li::after { content: ''; position: absolute; top: 0.0625rem; left: calc(50% - 0.625rem); width: 1.25rem; height: 1.25rem; border: 0.25rem solid var(--line); border-radius: 50%; background: var(--sl-color-bg); }
