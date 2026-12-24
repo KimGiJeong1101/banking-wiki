@@ -102,6 +102,11 @@
 | 가압류 | provisional-attachment | 압류(attachment)와 구분 |
 | 경매 | auction | 부동산 경매만 다룸 |
 | 소멸시효 | statute-of-limitations | |
+| 계좌 | account | 계좌 개설부터 해지까지의 흐름 |
+| 예금과 적금 | deposit-types | |
+| 예금 이자 계산 | deposit-interest | 대출 이자 계산(interest-calculation)과 구분 |
+| 중도해지 | early-termination | 예금·적금 기준 |
+| 휴면예금 | dormant-deposit | |
 
 ## 확인 방법
 

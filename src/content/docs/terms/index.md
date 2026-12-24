@@ -59,3 +59,10 @@ sidebar:
 - [가압류](/terms/provisional-attachment/): 판결을 받기 전에 고객의 재산을 임시로 묶어 두는 일
 - [경매](/terms/auction/): 법원이 고객의 부동산을 팔아 빚을 갚게 하는 절차
 - [소멸시효](/terms/statute-of-limitations/): 받을 권리를 오랫동안 쓰지 않으면 그 권리가 없어지는 제도
+
+## 예금과 적금
+
+- [예금과 적금](/terms/deposit-types/): 돈을 한 번에 맡기는지, 나눠서 맡기는지에 따른 상품의 구분
+- [예금 이자 계산](/terms/deposit-interest/): 맡긴 돈에 붙는 이자와 그 이자에서 떼는 세금
+- [중도해지](/terms/early-termination/): 약속한 만기 전에 예금이나 적금을 끝내고 돈을 찾는 일
+- [휴면예금](/terms/dormant-deposit/): 오랫동안 찾지 않아 법적으로 돌려받을 권리의 기간이 지난 예금

@@ -28,7 +28,7 @@ sidebar:
 
 ## 관련 업무
 
-[수신 개요](/deposit/)
+[계좌 개설부터 해지까지](/deposit/account/)
 
 ## 출처와 확인 상태
 

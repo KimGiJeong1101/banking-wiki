@@ -33,7 +33,7 @@ sidebar:
 
 ## 관련 업무
 
-[대출 심사 흐름](/loan/screening/), [수신 개요](/deposit/)
+[대출 심사 흐름](/loan/screening/), [계좌 개설부터 해지까지](/deposit/account/)
 
 ## 출처와 확인 상태
 
