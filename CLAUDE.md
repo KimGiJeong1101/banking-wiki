@@ -138,6 +138,10 @@
 | 의심거래·고액현금거래 보고 | suspicious-transaction-report | STR과 CTR을 한 글에서 다룸 |
 | 착오송금 | mistaken-transfer | |
 | 보이스피싱 피해구제 | phishing-relief | 법에서는 전기통신금융사기 |
+| 대리인 거래 | agent-transaction | |
+| 약관 | terms-and-conditions | 고객별 조건을 정하는 약정과 구분 |
+| 자기앞수표와 부도 | cashiers-check | 어음의 부도도 함께 다룸 |
+| 적수 | accumulated-balance | 날마다의 잔액을 더한 값 |
 
 ## 확인 방법
 

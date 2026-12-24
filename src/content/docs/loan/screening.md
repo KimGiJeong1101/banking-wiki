@@ -49,7 +49,7 @@ flowchart TD
 
 - 상담: [대출모집인](/terms/loan-broker/)
 - 신청과 심사: [적합성·적정성 원칙](/terms/suitability/), [실명확인과 고객확인](/terms/customer-verification/)
-- 약정: [대출 금리](/terms/loan-rate/), [상환 방식](/terms/repayment-method/), [근저당](/terms/floating-mortgage/), [보증인](/terms/guarantor/), [대출 부대비용](/terms/loan-incidental-costs/)
+- 약정: [대출 금리](/terms/loan-rate/), [상환 방식](/terms/repayment-method/), [근저당](/terms/floating-mortgage/), [보증인](/terms/guarantor/), [대출 부대비용](/terms/loan-incidental-costs/), [약관](/terms/terms-and-conditions/), [대리인 거래](/terms/agent-transaction/)
 - 실행: [기표](/terms/booking/), [대환](/terms/refinancing/)
 - 실행 이후([대출 실행부터 만기까지](/loan/repayment/)): [청약철회권](/terms/withdrawal-right/), [중도상환수수료](/terms/prepayment-fee/)
 

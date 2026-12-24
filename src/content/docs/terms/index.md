@@ -113,3 +113,10 @@ sidebar:
 - [의심거래·고액현금거래 보고](/terms/suspicious-transaction-report/): 자금세탁이 의심되거나 큰 현금이 오간 거래를 금융정보분석원에 알리는 일
 - [착오송금](/terms/mistaken-transfer/): 계좌번호 등을 잘못 입력해 엉뚱한 사람에게 돈을 보낸 일
 - [보이스피싱 피해구제](/terms/phishing-relief/): 보이스피싱에 쓰인 계좌를 멈추고 남은 돈을 피해자에게 돌려주는 절차
+
+## 대리인, 약관, 수표, 계산
+
+- [대리인 거래](/terms/agent-transaction/): 고객 대신 다른 사람이 와서 하는 금융거래
+- [약관](/terms/terms-and-conditions/): 여러 고객과 같은 내용으로 계약하려고 금융회사가 미리 만들어 둔 계약 내용
+- [자기앞수표와 부도](/terms/cashiers-check/): 은행이 지급을 책임지는 수표와, 수표나 어음의 돈을 받지 못하게 되는 일
+- [적수](/terms/accumulated-balance/): 이자를 계산하려고 날마다의 잔액을 모두 더한 값

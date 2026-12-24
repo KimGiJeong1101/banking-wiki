@@ -27,9 +27,10 @@ flowchart TD
 
 | 법 | 무엇을 정하나 |
 |---|---|
-| 상호저축은행법 | 저축은행이 할 수 있는 업무, 고객의 [금리인하 요구권](/terms/rate-cut-request/) |
+| 상호저축은행법 | 저축은행이 할 수 있는 업무, 고객의 [금리인하 요구권](/terms/rate-cut-request/), [약관](/terms/terms-and-conditions/)의 보고와 공개 |
 | 상호저축은행업감독규정 | [DSR](/terms/dsr/)과 [LTV](/terms/ltv/), [자산건전성 분류](/terms/asset-soundness/), [대손충당금](/terms/loan-loss-provision/), [BIS 자기자본비율](/terms/bis-ratio/) |
 | 금융소비자보호법 | 상품 설명, [적합성·적정성 원칙](/terms/suitability/), [청약철회권](/terms/withdrawal-right/), [중도상환수수료](/terms/prepayment-fee/) |
+| 약관규제법 | [약관](/terms/terms-and-conditions/)의 설명과 불공정한 조항의 효력 |
 | 금융실명법 | 실제 이름으로 거래하기([실명확인](/terms/customer-verification/)), [금융거래 비밀보장](/terms/financial-secrecy/) |
 | 특정금융정보법 | 자금세탁을 막기 위한 [고객확인](/terms/customer-verification/), [의심거래·고액현금거래 보고](/terms/suspicious-transaction-report/) |
 | [개인정보 보호법](/terms/personal-information-protection/) | 고객의 정보를 모으고, 쓰고, 지우는 방법 |
@@ -58,7 +59,8 @@ flowchart TD
 | 통신사기피해환급법 | [계좌](/deposit/account/)를 만들 때의 거래 목적 확인, [보이스피싱 계좌의 지급정지와 피해 환급](/terms/phishing-relief/) |
 | 소득세법, 지방세법 | [예금 이자](/terms/deposit-interest/)에서 떼는 세금 |
 | 조세특례제한법 | [세금 우대 예금](/terms/tax-favored-deposit/)의 대상과 한도 |
-| 민법 | [예금 상속](/terms/deposit-inheritance/) |
+| 민법 | [예금 상속](/terms/deposit-inheritance/), [대리인 거래](/terms/agent-transaction/) |
+| 수표법, 부정수표단속법 | [자기앞수표와 부도](/terms/cashiers-check/) |
 | 서민금융법 | [휴면예금](/terms/dormant-deposit/)의 이전과 지급 |
 
 ## 자주 나오는 숫자
@@ -120,6 +122,8 @@ flowchart TD
 | [전자금융거래 오류](/terms/electronic-financial-transactions/) 처리 결과 알림 | 고객이 요구한 날부터 2주 안 |
 | [개인정보 유출](/terms/personal-information-protection/) 통지 | 알게 된 때부터 72시간 안 |
 | [거래 내용을 제공한 사실](/terms/financial-secrecy/) 통보 | 제공한 날부터 10일 안 |
+| [수표](/terms/cashiers-check/)를 은행에 내는 기간 | 발행일부터 10일 안 |
+| [약관](/terms/terms-and-conditions/)을 만들거나 바꾼 뒤 보고 | 10일 안. 정해진 경우에는 미리 신고 |
 | [고액현금거래 보고](/terms/suspicious-transaction-report/) | 하루 현금 1,000만 원 이상, 30일 안 |
 | [BIS 자기자본비율](/terms/bis-ratio/) | 자산 1조 원 이상 8%, 1조 원 미만 7% 이상 |
 
@@ -147,7 +151,8 @@ flowchart TD
 
 2026년 12월 25일에 확인했습니다. 조문 번호는 연결된 각 글의 "출처와 확인 상태"에도 있습니다.
 
-- 업무 전체: [상호저축은행법 제11조, 제14조의2](https://www.law.go.kr/법령/상호저축은행법), [상호저축은행업감독규정 제36조, 제38조, 제44조](https://www.law.go.kr/행정규칙/상호저축은행업감독규정), [감독규정 별표 5](https://www.law.go.kr/LSW/flDownload.do?flSeq=169812717) (2026년 1월 2일 개정본), [금융소비자보호법 제17~20조, 제46조](https://www.law.go.kr/법령/금융소비자보호에관한법률), [금융실명법 제3조, 제4조, 제4조의2](https://www.law.go.kr/법령/금융실명거래및비밀보장에관한법률), [특정금융정보법 제4조, 제4조의2, 제5조의2](https://www.law.go.kr/법령/특정금융거래정보의보고및이용등에관한법률), [같은 법 시행령 제8조의2](https://www.law.go.kr/법령/특정금융거래정보의보고및이용등에관한법률시행령)
+- 업무 전체: [상호저축은행법 제11조, 제14조의2, 제18조의3](https://www.law.go.kr/법령/상호저축은행법), [상호저축은행업감독규정 제36조, 제38조, 제44조](https://www.law.go.kr/행정규칙/상호저축은행업감독규정), [감독규정 별표 5](https://www.law.go.kr/LSW/flDownload.do?flSeq=169812717) (2026년 1월 2일 개정본), [금융소비자보호법 제17~20조, 제46조](https://www.law.go.kr/법령/금융소비자보호에관한법률), [금융실명법 제3조, 제4조, 제4조의2](https://www.law.go.kr/법령/금융실명거래및비밀보장에관한법률), [특정금융정보법 제4조, 제4조의2, 제5조의2](https://www.law.go.kr/법령/특정금융거래정보의보고및이용등에관한법률), [같은 법 시행령 제8조의2](https://www.law.go.kr/법령/특정금융거래정보의보고및이용등에관한법률시행령)
+- 약관, 대리인, 수표: [약관규제법 제3조, 제6조](https://www.law.go.kr/법령/약관의규제에관한법률), [민법 제114조, 제130조](https://www.law.go.kr/법령/민법), [수표법 제29조](https://www.law.go.kr/법령/수표법), [부정수표단속법 제2조](https://www.law.go.kr/법령/부정수표단속법)
 - 개인정보와 전자금융: [개인정보 보호법 시행령 제39조](https://www.law.go.kr/법령/개인정보보호법시행령), [전자금융거래법 제8조](https://www.law.go.kr/법령/전자금융거래법), [같은 법 시행령 제12조](https://www.law.go.kr/법령/전자금융거래법시행령)
 - 이자 상한: [대부업법 제15조](https://www.law.go.kr/법령/대부업등의등록및금융이용자보호에관한법률), [같은 법 시행령 제9조](https://www.law.go.kr/법령/대부업등의등록및금융이용자보호에관한법률시행령)
 - 인지세와 모집인 수수료: [인지세법 제3조, 제6조](https://www.law.go.kr/법령/인지세법), [대부업법 제11조의2](https://www.law.go.kr/법령/대부업등의등록및금융이용자보호에관한법률)
