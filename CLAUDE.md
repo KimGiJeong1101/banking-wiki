@@ -127,6 +127,9 @@
 | 예금 상속 | deposit-inheritance | 채무 상속(debt-inheritance)과 구분 |
 | 예금담보대출 | deposit-secured-loan | |
 | 세금 우대 예금 | tax-favored-deposit | 비과세종합저축 포함 |
+| 개인정보 보호법 | personal-information-protection | 신용정보법과 구분 |
+| 전자금융거래법 | electronic-financial-transactions | |
+| BIS 자기자본비율 | bis-ratio | |
 
 ## 확인 방법
 

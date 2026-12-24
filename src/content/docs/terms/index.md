@@ -93,3 +93,9 @@ sidebar:
 - [예금 상속](/terms/deposit-inheritance/): 사망한 고객의 예금을 상속인에게 돌려주는 일
 - [예금담보대출](/terms/deposit-secured-loan/): 맡겨 둔 예금이나 적금을 담보로 돈을 빌리는 대출
 - [세금 우대 예금](/terms/tax-favored-deposit/): 정해진 조건을 갖춘 사람이 이자에 대한 세금을 덜 내거나 내지 않는 예금
+
+## 고객 정보, 전자금융, 건전성
+
+- [개인정보 보호법](/terms/personal-information-protection/): 고객을 알아볼 수 있는 정보를 모으고 쓰고 지우는 방법을 정한 법
+- [전자금융거래법](/terms/electronic-financial-transactions/): 앱, 인터넷뱅킹, 자동화기기로 하는 금융거래의 규칙과 책임을 정한 법
+- [BIS 자기자본비율](/terms/bis-ratio/): 금융회사가 손실을 자기 돈으로 얼마나 버틸 수 있는지 나타내는 비율
