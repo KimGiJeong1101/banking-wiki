@@ -66,3 +66,10 @@ sidebar:
 - [예금 이자 계산](/terms/deposit-interest/): 맡긴 돈에 붙는 이자와 그 이자에서 떼는 세금
 - [중도해지](/terms/early-termination/): 약속한 만기 전에 예금이나 적금을 끝내고 돈을 찾는 일
 - [휴면예금](/terms/dormant-deposit/): 오랫동안 찾지 않아 법적으로 돌려받을 권리의 기간이 지난 예금
+
+## 신용, 보증, 금리
+
+- [신용평점](/terms/credit-score/): 빌린 돈을 잘 갚을 가능성을 점수로 나타낸 것
+- [보증인](/terms/guarantor/): 돈을 빌린 사람이 갚지 못하면 대신 갚겠다고 약속한 사람
+- [대출 금리](/terms/loan-rate/): 대출 이자의 비율이 정해지는 방법과 고정금리, 변동금리의 차이
+- [금리인하 요구권](/terms/rate-cut-request/): 신용이 좋아진 고객이 대출 금리를 낮춰 달라고 요구할 수 있는 권리

@@ -2,7 +2,7 @@
 title: 대출 심사 흐름
 description: 대출 상담부터 실행 후 관리까지의 단계와 단계별 확인 내용
 sidebar:
-  order: 1
+  order: 2
 ---
 
 대출 심사는 "이 고객이 갚을 수 있는가, 못 갚으면 어떻게 회수하는가"를 확인하는 일입니다.
@@ -35,7 +35,7 @@ flowchart TD
 ## 심사에서 보는 것
 
 1. 갚을 능력: 소득에 비해 빚 부담이 큰지 봅니다. 대표 지표가 [DSR](/terms/dsr/)입니다.
-2. 갚아 온 기록: 신용평점과 과거 연체를 봅니다.
+2. 갚아 온 기록: [신용평점](/terms/credit-score/)과 과거 연체를 봅니다.
 3. 담보: 못 갚을 때 회수할 재산이 충분한지 봅니다. 대표 지표가 [LTV](/terms/ltv/)입니다.
 4. 용도: 빌린 돈을 어디에 쓰는지 봅니다.
 
@@ -43,12 +43,12 @@ flowchart TD
 
 ## 함께 알아 둘 규칙
 
-신용상태가 좋아진 고객은 금리를 낮춰 달라고 요구할 수 있습니다(금리인하 요구권). 저축은행은 계약하려는 고객에게 이 권리를 알려야 합니다.
+신용상태가 좋아진 고객은 금리를 낮춰 달라고 요구할 수 있습니다([금리인하 요구권](/terms/rate-cut-request/)). 저축은행은 계약하려는 고객에게 이 권리를 알려야 합니다.
 
 단계마다 함께 나오는 용어입니다.
 
 - 신청과 심사: [적합성·적정성 원칙](/terms/suitability/), [실명확인과 고객확인](/terms/customer-verification/)
-- 약정: [상환 방식](/terms/repayment-method/), [근저당](/terms/floating-mortgage/)
+- 약정: [대출 금리](/terms/loan-rate/), [상환 방식](/terms/repayment-method/), [근저당](/terms/floating-mortgage/), [보증인](/terms/guarantor/)
 - 실행: [기표](/terms/booking/), [대환](/terms/refinancing/)
 - 실행 이후([대출 실행부터 만기까지](/loan/repayment/)): [청약철회권](/terms/withdrawal-right/), [중도상환수수료](/terms/prepayment-fee/)
 

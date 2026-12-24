@@ -108,6 +108,11 @@
 | 중도해지 | early-termination | 예금·적금 기준 |
 | 휴면예금 | dormant-deposit | |
 | 법과 규제 한눈에 보기 | summary | `regulation/` 폴더. 다른 글의 법과 숫자를 모은 글이라, 원래 글의 수치를 고치면 함께 고침 |
+| 대출의 종류 | types | `loan/` 폴더 |
+| 신용평점 | credit-score | 흔히 신용점수 |
+| 보증인 | guarantor | |
+| 대출 금리 | loan-rate | |
+| 금리인하 요구권 | rate-cut-request | |
 
 ## 확인 방법
 
