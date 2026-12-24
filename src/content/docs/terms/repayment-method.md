@@ -38,7 +38,7 @@ sidebar:
 
 ## 관련 업무
 
-[대출 심사 흐름](/loan/screening/), [DSR](/terms/dsr/)
+[대출 심사 흐름](/loan/screening/), [대출 실행부터 만기까지](/loan/repayment/), [DSR](/terms/dsr/)
 
 ## 출처와 확인 상태
 

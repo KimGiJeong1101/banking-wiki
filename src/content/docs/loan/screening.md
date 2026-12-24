@@ -50,7 +50,7 @@ flowchart TD
 - 신청과 심사: [적합성·적정성 원칙](/terms/suitability/), [실명확인과 고객확인](/terms/customer-verification/)
 - 약정: [상환 방식](/terms/repayment-method/), [근저당](/terms/floating-mortgage/)
 - 실행: [기표](/terms/booking/), [대환](/terms/refinancing/)
-- 실행 이후: [청약철회권](/terms/withdrawal-right/), [중도상환수수료](/terms/prepayment-fee/)
+- 실행 이후([대출 실행부터 만기까지](/loan/repayment/)): [청약철회권](/terms/withdrawal-right/), [중도상환수수료](/terms/prepayment-fee/)
 
 ## 회사마다 다른 것
 

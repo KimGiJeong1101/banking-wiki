@@ -84,6 +84,11 @@
 | 대환 | refinancing | |
 | 청약철회권 | withdrawal-right | |
 | 중도상환수수료 | prepayment-fee | |
+| 상환 | repayment | 대출 실행부터 만기까지 |
+| 이자 계산 | interest-calculation | |
+| 연체이자 | late-interest | |
+| 만기 연장 | maturity-extension | |
+| 완납 | loan-payoff | |
 | 가수금 | suspense-receipt | |
 | 회수 | recovery | 연체부터 회수까지의 흐름 |
 | 추심 | debt-collection | 업무 전체인 채권 관리(collection)와 구분 |

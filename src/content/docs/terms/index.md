@@ -36,6 +36,13 @@ sidebar:
 - [청약철회권](/terms/withdrawal-right/): 대출을 받은 뒤 정해진 기간 안에 계약을 없던 일로 할 수 있는 권리
 - [중도상환수수료](/terms/prepayment-fee/): 만기 전에 대출을 갚을 때 내는 수수료
 
+## 이자와 만기
+
+- [이자 계산](/terms/interest-calculation/): 빌린 돈, 금리, 빌린 날수로 이자를 구하는 방법
+- [연체이자](/terms/late-interest/): 제때 갚지 않은 돈에 더 높은 금리로 붙는 이자
+- [만기 연장](/terms/maturity-extension/): 대출을 모두 갚기로 한 날을 뒤로 미루는 일
+- [완납](/terms/loan-payoff/): 원금과 이자를 모두 갚아 대출을 끝내는 일
+
 ## 채권 관리
 
 - [가수금](/terms/suspense-receipt/): 들어온 돈의 용도가 정해지지 않아 임시로 기록해 둔 금액
