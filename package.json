@@ -1,0 +1,17 @@
+{
+  "name": "banking-wiki",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "^0.43.4",
+    "astro": "^7.5.3",
+    "astro-mermaid": "^2.2.2",
+    "mermaid": "^12.4.1"
+  }
+}
