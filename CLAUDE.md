@@ -124,6 +124,9 @@
 | 신용회복위원회 채무조정 | ccrs-debt-adjustment | 금융회사가 직접 하는 채무조정(debt-adjustment)과 구분 |
 | 개인파산 | personal-bankruptcy | |
 | 채무 상속 | debt-inheritance | 예금 상속과 구분 |
+| 예금 상속 | deposit-inheritance | 채무 상속(debt-inheritance)과 구분 |
+| 예금담보대출 | deposit-secured-loan | |
+| 세금 우대 예금 | tax-favored-deposit | 비과세종합저축 포함 |
 
 ## 확인 방법
 
