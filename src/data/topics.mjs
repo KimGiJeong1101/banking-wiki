@@ -49,6 +49,12 @@ export const topics = [
       'mid-rate-loan', // 중금리대출과 서민금융상품
       'card-and-installment-finance', // 카드론·현금서비스·할부·리스
       'jeonse-loan', // 전세자금대출과 전세권
+      'loan-approval', // 승인과 전결
+      'property-register', // 등기부 보는 법
+      'multiple-debtor', // 다중채무자
+      'payment-guarantee', // 지급보증과 대지급
+      'payment-dates', // 약정일·이수일·기산일
+      'automatic-debit', // 자동이체와 출금동의
     ],
   },
   {
@@ -74,6 +80,7 @@ export const topics = [
       'loan-incident', // 사고관리(채권)
       'collection-outsourcing', // 추심 위탁
       'written-off-loan', // 특수채권과 소각
+      'repayment-deferral', // 상환유예
     ],
   },
   {
@@ -109,6 +116,7 @@ export const topics = [
       'credit-limit', // 신용공여 한도
       'miscellaneous-deposit', // 별단예금
       'accrued-interest', // 미수이자·미지급이자·선수이자
+      'core-banking-system', // 원장과 계정계·정보계
     ],
   },
   {
@@ -129,6 +137,7 @@ export const topics = [
       'loss-report', // 분실·도난 신고
       'illegal-contract-termination', // 위법계약해지권
       'certificate-issuance', // 금융 증명서 발급
+      'loan-block-service', // 여신거래 안심차단
     ],
   },
 ];

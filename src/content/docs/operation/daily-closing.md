@@ -28,7 +28,7 @@ flowchart TD
 | 단계 | 하는 일 | 관련 용어 |
 |---|---|---|
 | 업무 시작 | 전산의 날짜가 오늘로 바뀌었는지, 밤사이 처리가 잘 끝났는지 확인 | [영업일](/terms/business-day/) |
-| 낮 동안의 거래 | 대출을 내주고, 예금을 받고, 갚는 돈을 받음. 거래마다 장부에 기록 | [전표](/terms/voucher/), [기표](/terms/booking/) |
+| 낮 동안의 거래 | 대출을 내주고, 예금을 받고, 갚는 돈을 받음. 거래마다 장부에 기록 | [전표](/terms/voucher/), [기표](/terms/booking/), [원장](/terms/core-banking-system/) |
 | 돈과 장부 맞추기 | 창구의 현금, 다른 금융회사와 주고받은 돈, 장부의 합계를 비교 | [계정과목](/terms/account-title/), [가수금](/terms/suspense-receipt/), [별단예금](/terms/miscellaneous-deposit/) |
 | 하루 마감 | 그날의 장부를 확정하고 더 바꾸지 못하게 함 | |
 | 밤사이 처리 | 이자 계산, 연체 확인, 만기 처리처럼 전체 계좌를 한꺼번에 처리 | [이자 계산](/terms/interest-calculation/), [연체](/terms/delinquency/) |

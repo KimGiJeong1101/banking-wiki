@@ -177,6 +177,15 @@
 | 중금리대출과 서민금융상품 | mid-rate-loan | 사잇돌대출, 햇살론 포함 |
 | 카드론·현금서비스·할부·리스 | card-and-installment-finance | |
 | 전세자금대출과 전세권 | jeonse-loan | |
+| 약정일·이수일·기산일 | payment-dates | 대출에서 쓰는 날짜를 한 글에서 다룸 |
+| 원장과 계정계·정보계 | core-banking-system | |
+| 자동이체와 출금동의 | automatic-debit | 법에서는 추심이체 |
+| 여신거래 안심차단 | loan-block-service | |
+| 다중채무자 | multiple-debtor | |
+| 상환유예 | repayment-deferral | 만기 연장(maturity-extension)과 구분 |
+| 승인과 전결 | loan-approval | |
+| 지급보증과 대지급 | payment-guarantee | 보증인(guarantor), 보증부대출(guaranteed-loan)과 구분 |
+| 등기부 | property-register | 글 제목은 "등기부 보는 법" |
 
 ## 확인 방법
 
