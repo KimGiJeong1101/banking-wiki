@@ -55,6 +55,9 @@ export const topics = [
       'payment-guarantee', // 지급보증과 대지급
       'payment-dates', // 약정일·이수일·기산일
       'automatic-debit', // 자동이체와 출금동의
+      'mydata', // 스크래핑과 마이데이터
+      'business-verification', // 사업자 확인
+      'collateral-trust', // 담보신탁
     ],
   },
   {
@@ -96,6 +99,7 @@ export const topics = [
       'deposit-secured-loan', // 예금담보대출
       'tax-favored-deposit', // 세금 우대 예금
       'cashiers-check', // 자기앞수표와 부도
+      'transfer-methods', // 이체 방식과 이체 한도
     ],
   },
   {
@@ -117,6 +121,7 @@ export const topics = [
       'miscellaneous-deposit', // 별단예금
       'accrued-interest', // 미수이자·미지급이자·선수이자
       'core-banking-system', // 원장과 계정계·정보계
+      'internal-control', // 책임자 승인과 내부통제
     ],
   },
   {

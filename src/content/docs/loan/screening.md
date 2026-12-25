@@ -34,9 +34,9 @@ flowchart TD
 
 ## 심사에서 보는 것
 
-1. 갚을 능력: 소득에 비해 빚 부담이 큰지 봅니다. 대표 지표가 [DSR](/terms/dsr/)입니다. 먼저 서류 등으로 [소득을 확인](/terms/income-verification/)합니다. 여러 곳에서 빌린 [다중채무자](/terms/multiple-debtor/)인지도 봅니다.
+1. 갚을 능력: 소득에 비해 빚 부담이 큰지 봅니다. 대표 지표가 [DSR](/terms/dsr/)입니다. 먼저 서류나 [자동으로 가져온 정보](/terms/mydata/)로 [소득을 확인](/terms/income-verification/)합니다. 사업자라면 [사업을 실제로 하고 있는지](/terms/business-verification/)도 봅니다. 여러 곳에서 빌린 [다중채무자](/terms/multiple-debtor/)인지도 봅니다.
 2. 갚아 온 기록: [신용평점](/terms/credit-score/)과 과거 연체를 봅니다.
-3. 담보: 못 갚을 때 회수할 재산이 충분한지 봅니다. 부동산이라면 [등기부](/terms/property-register/)로 주인과 먼저 잡힌 권리를 확인하고, [담보를 평가](/terms/collateral-valuation/)해 값을 정합니다. 대표 지표가 [LTV](/terms/ltv/)입니다.
+3. 담보: 못 갚을 때 회수할 재산이 충분한지 봅니다. 부동산이라면 [등기부](/terms/property-register/)로 주인과 먼저 잡힌 권리를 확인하고, [담보를 평가](/terms/collateral-valuation/)해 값을 정합니다. 담보를 잡는 방법에는 [근저당](/terms/floating-mortgage/)과 [담보신탁](/terms/collateral-trust/) 등이 있습니다. 대표 지표가 [LTV](/terms/ltv/)입니다.
 4. 용도: 빌린 돈을 어디에 쓰는지 봅니다. 신청할 때 말한 용도를 계약서나 견적서 등으로 확인하고, 실행한 뒤에는 영수증이나 세금계산서 등으로 실제로 그렇게 썼는지 확인합니다. 예를 들어 가게 재료를 산다고 빌린 사업자금으로 집을 사면 용도와 다르게 쓴 것(용도 외 유용)입니다.
 5. 법에서 정한 상한: 한 고객에게 이미 빌려준 돈까지 더해 [신용공여 한도](/terms/credit-limit/)를 넘지 않는지 봅니다.
 

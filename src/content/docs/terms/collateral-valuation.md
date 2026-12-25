@@ -78,7 +78,7 @@ sidebar:
 
 ## 관련 업무
 
-[대출 심사 흐름](/loan/screening/), [LTV](/terms/ltv/)
+[대출 심사 흐름](/loan/screening/), [LTV](/terms/ltv/), [담보신탁](/terms/collateral-trust/)
 
 ## 출처와 확인 상태
 

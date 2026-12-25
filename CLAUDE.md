@@ -186,6 +186,11 @@
 | 승인과 전결 | loan-approval | |
 | 지급보증과 대지급 | payment-guarantee | 보증인(guarantor), 보증부대출(guaranteed-loan)과 구분 |
 | 등기부 | property-register | 글 제목은 "등기부 보는 법" |
+| 이체 방식과 이체 한도 | transfer-methods | 타행환, 펌뱅킹, 적요 포함 |
+| 스크래핑과 마이데이터 | mydata | 신용정보 조회와 동의(credit-inquiry-consent)와 구분 |
+| 책임자 승인과 내부통제 | internal-control | 대출을 결정하는 승인(loan-approval)과 구분 |
+| 사업자 확인 | business-verification | |
+| 담보신탁 | collateral-trust | 근저당(floating-mortgage)과 구분 |
 
 ## 확인 방법
 

@@ -64,7 +64,7 @@ flowchart TD
 
 ## 관련 업무
 
-[계좌 개설부터 해지까지](/deposit/account/)
+[계좌 개설부터 해지까지](/deposit/account/), [이체 방식과 이체 한도](/terms/transfer-methods/)
 
 ## 출처와 확인 상태
 
