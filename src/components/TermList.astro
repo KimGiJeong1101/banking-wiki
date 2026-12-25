@@ -82,5 +82,9 @@ const key = (text: string) => text.replace(/\s/g, '').toLowerCase();
 	.terms li::before { content: ''; position: absolute; left: 0.4rem; top: 0; bottom: 0; width: 0.2rem; background: var(--line); }
 	.terms li::after { content: ''; position: absolute; left: 0; top: 0.75rem; width: 1rem; height: 1rem; border: 0.2rem solid var(--line); border-radius: 50%; background: var(--sl-color-bg); }
 	.terms a { display: block; font-weight: 700; color: var(--sl-color-white); text-decoration: none; }
+	/* 용어가 많아 넓은 화면에서는 두 칸으로 나눠 스크롤을 줄인다 */
+	@media (min-width: 72rem) {
+		.terms { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.5rem; }
+	}
 	.terms span { font-size: var(--sl-text-sm); color: var(--sl-color-gray-2); }
 </style>
