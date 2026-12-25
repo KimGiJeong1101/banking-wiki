@@ -44,11 +44,15 @@ flowchart TD
 | 인지세법 | 대출 계약서에 붙는 세금([대출 부대비용](/terms/loan-incidental-costs/)) |
 | 개인채무자보호법 | [기한의 이익 상실](/terms/acceleration/) 통지, [추심](/terms/debt-collection/) 횟수, [채무조정](/terms/debt-adjustment/), [채권 매각](/terms/loan-sale/), [추심 위탁](/terms/collection-outsourcing/) |
 | 채권추심법 | 추심할 때 하면 안 되는 일, [빚을 증명하는 서류](/terms/certificate-issuance/) 발급 |
-| 신용정보법 | [신용평점](/terms/credit-score/)과 고객의 권리, [연체정보 등록](/terms/delinquency-record/) |
+| 신용정보법 | [신용정보 조회와 동의](/terms/credit-inquiry-consent/), [신용평점](/terms/credit-score/)과 고객의 권리, [연체정보 등록](/terms/delinquency-record/) |
 | 서민금융법 | [신용회복위원회 채무조정](/terms/ccrs-debt-adjustment/), 서민금융진흥원의 [보증](/terms/guaranteed-loan/) |
 | 보증인보호법 | 호의로 선 [보증인](/terms/guarantor/)의 보호 |
 | 민법, 상법 | [근저당](/terms/floating-mortgage/), [질권](/terms/pledge/), [변제충당](/terms/payment-application/), [대위변제](/terms/subrogation/), [소멸시효](/terms/statute-of-limitations/), [채무 상속](/terms/debt-inheritance/) |
 | 어음법 | [어음할인](/terms/bill-discount/) |
+| 전자서명법, 전자문서법 | [전자약정과 전자서명](/terms/electronic-agreement/)의 효력 |
+| 여신전문금융업법 | [카드론, 할부, 리스](/terms/card-and-installment-finance/)의 뜻과 할 수 있는 회사 |
+| 특정동산저당법 | [자동차](/terms/auto-secured-loan/)에 잡는 저당권 |
+| 주택임대차보호법 | [세입자의 보증금](/terms/collateral-valuation/) 보호, [전세](/terms/jeonse-loan/) |
 | 민사소송법, 소송촉진법 | [지급명령](/terms/payment-order/) |
 | 민사집행법 | [가압류](/terms/provisional-attachment/), 압류, [경매](/terms/auction/) |
 | 채무자회생법 | [개인회생](/terms/personal-rehabilitation/), [개인파산](/terms/personal-bankruptcy/) |
@@ -166,7 +170,8 @@ flowchart TD
 - 금리인하 요구 답변, 신용공여 한도: [상호저축은행법 시행령 제9조, 제10조의3](https://www.law.go.kr/법령/상호저축은행법시행령)
 - 위법계약해지 기간, 소송을 낼 수 없는 분쟁의 금액: [금융소비자보호법 시행령 제36조, 제38조](https://www.law.go.kr/법령/금융소비자보호에관한법률시행령)
 - 빚을 증명하는 서류: [채권추심법 제5조](https://www.law.go.kr/법령/채권의공정한추심에관한법률)
-- 신용평점과 보증: [신용정보법 제36조, 제36조의2, 제39조](https://www.law.go.kr/법령/신용정보의이용및보호에관한법률), [보증인보호법 제4조, 제5조, 제7조](https://www.law.go.kr/법령/보증인보호를위한특별법)
+- 신용정보 동의, 신용평점과 보증: [신용정보법 제32조, 제36조, 제36조의2, 제39조](https://www.law.go.kr/법령/신용정보의이용및보호에관한법률), [보증인보호법 제4조, 제5조, 제7조](https://www.law.go.kr/법령/보증인보호를위한특별법)
+- 전자서명, 할부와 리스, 자동차, 세입자: [전자서명법 제3조](https://www.law.go.kr/법령/전자서명법), [전자문서법 제4조](https://www.law.go.kr/법령/전자문서및전자거래기본법), [여신전문금융업법 제2조](https://www.law.go.kr/법령/여신전문금융업법), [특정동산저당법 제5조](https://www.law.go.kr/법령/자동차등특정동산저당법), [주택임대차보호법 제3조, 제3조의2](https://www.law.go.kr/법령/주택임대차보호법)
 - 연체와 추심: [개인채무자보호법 제3조, 제6~8조, 제10조, 제11조, 제16조, 제25조, 제35조](https://www.law.go.kr/법령/개인금융채권의관리및개인금융채무자의보호에관한법률), [같은 법 시행령 제4조, 제7조](https://www.law.go.kr/법령/개인금융채권의관리및개인금융채무자의보호에관한법률시행령)
 - 연체정보, 신용회복위원회: [신용정보법 시행령 제30조의3](https://www.law.go.kr/법령/신용정보의이용및보호에관한법률시행령), 신용회복위원회의 [채무조정 제도 비교](https://www.ccrs.or.kr/cms/com/index.do?MENU_ID=490)
 - 담보, 소멸시효, 상속, 장부 보관: [민법 제162조, 제165조, 제345조, 제357조, 제479조, 제481조, 제1019조](https://www.law.go.kr/법령/민법), [상법 제33조, 제64조](https://www.law.go.kr/법령/상법)
@@ -175,4 +180,4 @@ flowchart TD
 - 법의 층 구분, 부칙 설명과 회사마다 다른 것은 일반적인 설명입니다.
 - 이 사이트에서 다룬 법만 모았습니다. 업무와 관련 있지만 다루지 않은 법도 있습니다.
 
-검색어: 법, 법률, 규제, 규정, 감독규정, 시행령, 시행세칙, 부칙, 상호저축은행법, 저축은행법, 금소법, 금융소비자보호법, 개인채무자보호법, 대부업법, 민사집행법, 예금자보호법, 한도, 기준, 숫자, 채권추심법, 어음법
+검색어: 법, 법률, 규제, 규정, 감독규정, 시행령, 시행세칙, 부칙, 상호저축은행법, 저축은행법, 금소법, 금융소비자보호법, 개인채무자보호법, 대부업법, 민사집행법, 예금자보호법, 한도, 기준, 숫자, 채권추심법, 어음법, 전자서명법, 여신전문금융업법, 여전법, 특정동산저당법, 주택임대차보호법, 임대차보호법, 신용정보법

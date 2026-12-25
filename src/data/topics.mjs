@@ -41,6 +41,14 @@ export const topics = [
       'pledge', // 질권
       'payment-application', // 변제충당
       'bill-discount', // 어음할인과 표지어음
+      'interest-refund', // 환출이자
+      'credit-inquiry-consent', // 신용정보 조회와 동의
+      'electronic-agreement', // 전자약정과 전자서명
+      'securities-backed-loan', // 유가증권담보대출과 스탁론
+      'auto-secured-loan', // 자동차담보대출
+      'mid-rate-loan', // 중금리대출과 서민금융상품
+      'card-and-installment-finance', // 카드론·현금서비스·할부·리스
+      'jeonse-loan', // 전세자금대출과 전세권
     ],
   },
   {
@@ -99,6 +107,8 @@ export const topics = [
       'accumulated-balance', // 적수
       'delinquency-rate', // 연체율
       'credit-limit', // 신용공여 한도
+      'miscellaneous-deposit', // 별단예금
+      'accrued-interest', // 미수이자·미지급이자·선수이자
     ],
   },
   {

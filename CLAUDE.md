@@ -167,6 +167,16 @@
 | 분실·도난 신고 | loss-report | 현장에서는 사고신고라고도 부름 |
 | 위법계약해지권 | illegal-contract-termination | 청약철회권(withdrawal-right)과 구분 |
 | 금융 증명서 발급 | certificate-issuance | |
+| 별단예금 | miscellaneous-deposit | 고객이 가입하는 상품이 아님 |
+| 환출이자 | interest-refund | |
+| 미수이자·미지급이자·선수이자 | accrued-interest | 세 용어를 한 글에서 다룸 |
+| 신용정보 조회와 동의 | credit-inquiry-consent | 신용평점(credit-score)과 구분 |
+| 전자약정과 전자서명 | electronic-agreement | |
+| 유가증권담보대출 | securities-backed-loan | 스탁론 포함 |
+| 자동차담보대출 | auto-secured-loan | |
+| 중금리대출과 서민금융상품 | mid-rate-loan | 사잇돌대출, 햇살론 포함 |
+| 카드론·현금서비스·할부·리스 | card-and-installment-finance | |
+| 전세자금대출과 전세권 | jeonse-loan | |
 
 ## 확인 방법
 
