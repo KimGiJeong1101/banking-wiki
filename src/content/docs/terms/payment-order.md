@@ -50,7 +50,7 @@ sidebar:
 
 ## 관련 업무
 
-[채권 관리의 법적 절차](/collection/legal-procedure/), [소멸시효](/terms/statute-of-limitations/)
+[채권 관리의 법적 절차](/collection/legal-procedure/), [소멸시효](/terms/statute-of-limitations/), [공증과 공정증서](/terms/notarial-deed/)
 
 ## 출처와 확인 상태
 

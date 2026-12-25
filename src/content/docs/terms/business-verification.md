@@ -56,7 +56,7 @@ sidebar:
 
 ## 관련 업무
 
-[대출의 종류](/loan/types/), [대출 심사 흐름](/loan/screening/), [소득 확인](/terms/income-verification/)
+[대출의 종류](/loan/types/), [대출 심사 흐름](/loan/screening/), [소득 확인](/terms/income-verification/), [재무제표 보는 법](/terms/financial-statements/)
 
 ## 출처와 확인 상태
 

@@ -29,7 +29,7 @@ flowchart TD
 |---|---|
 | 상호저축은행법 | 저축은행이 할 수 있는 업무, 고객의 [금리인하 요구권](/terms/rate-cut-request/), [약관](/terms/terms-and-conditions/)의 보고와 공개, [신용공여 한도](/terms/credit-limit/) |
 | 상호저축은행업감독규정 | [DSR](/terms/dsr/)과 [LTV](/terms/ltv/), [자산건전성 분류](/terms/asset-soundness/), [대손충당금](/terms/loan-loss-provision/), [BIS 자기자본비율](/terms/bis-ratio/) |
-| 금융소비자보호법 | 상품 설명, [적합성·적정성 원칙](/terms/suitability/), [청약철회권](/terms/withdrawal-right/), [중도상환수수료](/terms/prepayment-fee/), [위법계약해지권](/terms/illegal-contract-termination/), [분쟁조정](/terms/complaint-handling/) |
+| 금융소비자보호법 | [설명의무](/terms/duty-to-explain/), [구속성 예금(꺾기)](/terms/tied-selling/) 금지, [적합성·적정성 원칙](/terms/suitability/), [청약철회권](/terms/withdrawal-right/), [중도상환수수료](/terms/prepayment-fee/), [위법계약해지권](/terms/illegal-contract-termination/), [분쟁조정](/terms/complaint-handling/) |
 | 약관규제법 | [약관](/terms/terms-and-conditions/)의 설명과 불공정한 조항의 효력 |
 | 금융실명법 | 실제 이름으로 거래하기([실명확인](/terms/customer-verification/)), [금융거래 비밀보장](/terms/financial-secrecy/) |
 | 특정금융정보법 | 자금세탁을 막기 위한 [고객확인](/terms/customer-verification/), [의심거래·고액현금거래 보고](/terms/suspicious-transaction-report/) |
@@ -41,20 +41,21 @@ flowchart TD
 | 법 | 무엇을 정하나 |
 |---|---|
 | 대부업법 | [이자](/terms/interest-calculation/)의 상한. 이름과 달리 저축은행 대출에도 적용. [대출모집인](/terms/loan-broker/)의 수수료 |
-| 인지세법 | 대출 계약서에 붙는 세금([대출 부대비용](/terms/loan-incidental-costs/)) |
+| 인지세법, 지방세법 | 대출 계약서와 담보 등기에 붙는 세금([대출 부대비용](/terms/loan-incidental-costs/)) |
+| 외부감사법 | 회사의 [재무제표](/terms/financial-statements/)와 외부감사를 받는 회사 |
 | 개인채무자보호법 | [기한의 이익 상실](/terms/acceleration/) 통지, [추심](/terms/debt-collection/) 횟수, [채무조정](/terms/debt-adjustment/), [채권 매각](/terms/loan-sale/), [추심 위탁](/terms/collection-outsourcing/) |
 | 채권추심법 | 추심할 때 하면 안 되는 일, [빚을 증명하는 서류](/terms/certificate-issuance/) 발급 |
 | 신용정보법 | [신용정보 조회와 동의](/terms/credit-inquiry-consent/), [신용평점](/terms/credit-score/)과 고객의 권리, [연체정보 등록](/terms/delinquency-record/) |
 | 서민금융법 | [신용회복위원회 채무조정](/terms/ccrs-debt-adjustment/), 서민금융진흥원의 [보증](/terms/guaranteed-loan/) |
 | 보증인보호법 | 호의로 선 [보증인](/terms/guarantor/)의 보호 |
-| 민법, 상법 | [근저당](/terms/floating-mortgage/), [질권](/terms/pledge/), [변제충당](/terms/payment-application/), [대위변제](/terms/subrogation/), [소멸시효](/terms/statute-of-limitations/), [채무 상속](/terms/debt-inheritance/) |
+| 민법, 상법 | [근저당](/terms/floating-mortgage/), [질권](/terms/pledge/), [변제충당](/terms/payment-application/), [대위변제](/terms/subrogation/), [소멸시효](/terms/statute-of-limitations/), [채무 상속](/terms/debt-inheritance/), [채무인수](/terms/debt-assumption/) |
 | 어음법 | [어음할인](/terms/bill-discount/) |
 | 전자서명법, 전자문서법 | [전자약정과 전자서명](/terms/electronic-agreement/)의 효력 |
 | 여신전문금융업법 | [카드론, 할부, 리스](/terms/card-and-installment-finance/)의 뜻과 할 수 있는 회사 |
 | 특정동산저당법 | [자동차](/terms/auto-secured-loan/)에 잡는 저당권 |
 | 주택임대차보호법 | [세입자의 보증금](/terms/collateral-valuation/) 보호, [전세](/terms/jeonse-loan/) |
 | 민사소송법, 소송촉진법 | [지급명령](/terms/payment-order/) |
-| 민사집행법 | [가압류](/terms/provisional-attachment/), 압류, [경매](/terms/auction/) |
+| 민사집행법, 공증인법 | [가압류](/terms/provisional-attachment/), 압류, [경매](/terms/auction/), [공정증서](/terms/notarial-deed/) |
 | 채무자회생법 | [개인회생](/terms/personal-rehabilitation/), [개인파산](/terms/personal-bankruptcy/) |
 
 ### 수신
@@ -86,6 +87,8 @@ flowchart TD
 | 대출 계약서의 [인지세](/terms/loan-incidental-costs/) | 5,000만 원 이하는 없음, 넘으면 금액에 따라 7만~35만 원 |
 | [대출모집인](/terms/loan-broker/)이 고객에게 받는 수수료 | 받을 수 없음 |
 | 한 고객에 대한 [신용공여 한도](/terms/credit-limit/) | 자기자본의 20% 안에서 법인 100억 원, 개인사업자 50억 원, 개인 8억 원(직전 회계연도 말 자산총액이 1조 원 이상이면 법인 120억 원, 개인사업자 60억 원) |
+| [구속성 예금(꺾기)](/terms/tied-selling/)으로 보는 경우 | 대출금이 처음 나간 날의 앞뒤 1개월 안에, 중소기업이나 신용평점이 낮은 고객 등이 한 달에 대출금의 1%를 넘게 넣는 예금에 가입할 때 |
+| 근저당을 등기할 때의 [등록면허세](/terms/loan-incidental-costs/) | 채권최고액의 0.2%. 그 세금의 20%를 지방교육세로 더 냄 |
 | [위법계약해지](/terms/illegal-contract-termination/) 요구 | 어긴 것을 안 날부터 1년, 계약한 날부터 5년 안. 금융회사는 10일 안에 답함 |
 
 ### 연체했을 때
@@ -116,6 +119,7 @@ flowchart TD
 | 항목 | 기준 |
 |---|---|
 | [예금자보호](/terms/deposit-protection/) | 한 사람이 금융회사 한 곳에서 원금과 정해진 이자를 합쳐 1억 원까지. 그 금융회사에 진 빚은 먼저 뺌 |
+| 저축은행이 내는 [예보료](/terms/deposit-protection/) | 매년 예금 등의 잔액의 0.4% |
 | [예금 이자의 세금](/terms/deposit-interest/) | 15.4%(소득세 14%, 지방소득세 1.4%) |
 | [비과세종합저축](/terms/tax-favored-deposit/) 한도 | 한 사람이 모든 금융회사를 합쳐 원금 5,000만 원까지(대상자만) |
 | [휴면예금](/terms/dormant-deposit/) 이전 통지 | 30만 원 이상이면 1개월 전 |
@@ -167,6 +171,9 @@ flowchart TD
 - 개인정보와 전자금융: [개인정보 보호법 시행령 제39조, 제39조의3](https://www.law.go.kr/법령/개인정보보호법시행령), [전자금융거래법 제8조, 제10조](https://www.law.go.kr/법령/전자금융거래법), [같은 법 시행령 제12조](https://www.law.go.kr/법령/전자금융거래법시행령)
 - 이자 상한: [대부업법 제15조](https://www.law.go.kr/법령/대부업등의등록및금융이용자보호에관한법률), [같은 법 시행령 제9조](https://www.law.go.kr/법령/대부업등의등록및금융이용자보호에관한법률시행령), [연체이자율에 관한 규정 제3조](https://www.law.go.kr/LSW/admRulInfoP.do?admRulSeq=2100000179356)
 - 인지세와 모집인 수수료: [인지세법 제3조, 제6조](https://www.law.go.kr/법령/인지세법), [대부업법 제11조의2](https://www.law.go.kr/법령/대부업등의등록및금융이용자보호에관한법률)
+- 꺾기로 보는 기준: [금융소비자보호에 관한 감독규정 제14조](https://www.law.go.kr/행정규칙/금융소비자보호에관한감독규정)
+- 담보 등기의 세금, 재무제표, 채무인수, 공정증서: [지방세법 제28조, 제151조](https://www.law.go.kr/법령/지방세법), [외부감사법 제2조, 제4조](https://www.law.go.kr/법령/주식회사등의외부감사에관한법률), [민법 제453~459조](https://www.law.go.kr/법령/민법), [민사집행법 제56조](https://www.law.go.kr/법령/민사집행법), [공증인법 제2조, 제56조의2](https://www.law.go.kr/법령/공증인법)
+- 예보료 비율: [예금보험공사 예금보험료 안내](https://www.kdic.or.kr/sp/dpsmprmfee/PrmFeeGudn/selectScrn.do)
 - 금리인하 요구 답변, 신용공여 한도: [상호저축은행법 시행령 제9조, 제10조의3](https://www.law.go.kr/법령/상호저축은행법시행령)
 - 위법계약해지 기간, 소송을 낼 수 없는 분쟁의 금액: [금융소비자보호법 시행령 제36조, 제38조](https://www.law.go.kr/법령/금융소비자보호에관한법률시행령)
 - 빚을 증명하는 서류: [채권추심법 제5조](https://www.law.go.kr/법령/채권의공정한추심에관한법률)

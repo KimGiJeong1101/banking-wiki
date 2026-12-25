@@ -58,6 +58,8 @@ export const topics = [
       'mydata', // 스크래핑과 마이데이터
       'business-verification', // 사업자 확인
       'collateral-trust', // 담보신탁
+      'financial-statements', // 재무제표 보는 법
+      'debt-assumption', // 채무인수
     ],
   },
   {
@@ -84,6 +86,7 @@ export const topics = [
       'collection-outsourcing', // 추심 위탁
       'written-off-loan', // 특수채권과 소각
       'repayment-deferral', // 상환유예
+      'notarial-deed', // 공증과 공정증서
     ],
   },
   {
@@ -143,6 +146,8 @@ export const topics = [
       'illegal-contract-termination', // 위법계약해지권
       'certificate-issuance', // 금융 증명서 발급
       'loan-block-service', // 여신거래 안심차단
+      'tied-selling', // 구속성 예금(꺾기)
+      'duty-to-explain', // 설명의무와 상품설명서
     ],
   },
 ];

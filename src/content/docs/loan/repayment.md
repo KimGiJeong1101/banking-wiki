@@ -31,7 +31,7 @@ flowchart TD
 | 만기 | 남은 돈을 모두 갚거나, 합의해 갚을 날을 미룸 | [만기 연장](/terms/maturity-extension/) |
 | 완납과 정리 | 대출을 끝내고 담보를 풀어 줌 | [완납](/terms/loan-payoff/), [근저당](/terms/floating-mortgage/), [금융 증명서 발급](/terms/certificate-issuance/) |
 
-만기 전에도 고객이 원하면 일부나 전부를 먼저 갚을 수 있습니다. 이때 [중도상환수수료](/terms/prepayment-fee/)가 붙을 수 있습니다. 이자를 미리 낸 대출이라면 쓰지 않은 기간의 이자([환출이자](/terms/interest-refund/))를 돌려받을 수 있습니다. 다른 대출로 갈아타는 [대환](/terms/refinancing/)도 기존 대출 쪽에서 보면 모두 갚고 끝나는 일입니다.
+만기 전에도 고객이 원하면 일부나 전부를 먼저 갚을 수 있습니다. 이때 [중도상환수수료](/terms/prepayment-fee/)가 붙을 수 있습니다. 이자를 미리 낸 대출이라면 쓰지 않은 기간의 이자([환출이자](/terms/interest-refund/))를 돌려받을 수 있습니다. 다른 대출로 갈아타는 [대환](/terms/refinancing/)도 기존 대출 쪽에서 보면 모두 갚고 끝나는 일입니다. 갚을 사람을 다른 사람으로 바꾸는 [채무인수](/terms/debt-assumption/)는 저축은행이 승낙해야 합니다.
 
 ## 예시
 

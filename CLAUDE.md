@@ -191,6 +191,11 @@
 | 책임자 승인과 내부통제 | internal-control | 대출을 결정하는 승인(loan-approval)과 구분 |
 | 사업자 확인 | business-verification | |
 | 담보신탁 | collateral-trust | 근저당(floating-mortgage)과 구분 |
+| 구속성 예금(꺾기) | tied-selling | 예금뿐 아니라 보험 등 다른 상품도 포함 |
+| 설명의무와 상품설명서 | duty-to-explain | 적합성·적정성 원칙(suitability)과 구분 |
+| 재무제표 | financial-statements | 글 제목은 "재무제표 보는 법" |
+| 공증과 공정증서 | notarial-deed | |
+| 채무인수 | debt-assumption | 채무 상속(debt-inheritance)과 구분 |
 
 ## 확인 방법
 

@@ -34,10 +34,10 @@ flowchart TD
 
 ## 심사에서 보는 것
 
-1. 갚을 능력: 소득에 비해 빚 부담이 큰지 봅니다. 대표 지표가 [DSR](/terms/dsr/)입니다. 먼저 서류나 [자동으로 가져온 정보](/terms/mydata/)로 [소득을 확인](/terms/income-verification/)합니다. 사업자라면 [사업을 실제로 하고 있는지](/terms/business-verification/)도 봅니다. 여러 곳에서 빌린 [다중채무자](/terms/multiple-debtor/)인지도 봅니다.
+1. 갚을 능력: 소득에 비해 빚 부담이 큰지 봅니다. 대표 지표가 [DSR](/terms/dsr/)입니다. 먼저 서류나 [자동으로 가져온 정보](/terms/mydata/)로 [소득을 확인](/terms/income-verification/)합니다. 사업자라면 [사업을 실제로 하고 있는지](/terms/business-verification/)도 봅니다. 회사라면 [재무제표](/terms/financial-statements/)로 돈을 벌고 있는지, 빚이 지나치게 많지 않은지 봅니다. 여러 곳에서 빌린 [다중채무자](/terms/multiple-debtor/)인지도 봅니다.
 2. 갚아 온 기록: [신용평점](/terms/credit-score/)과 과거 연체를 봅니다.
 3. 담보: 못 갚을 때 회수할 재산이 충분한지 봅니다. 부동산이라면 [등기부](/terms/property-register/)로 주인과 먼저 잡힌 권리를 확인하고, [담보를 평가](/terms/collateral-valuation/)해 값을 정합니다. 담보를 잡는 방법에는 [근저당](/terms/floating-mortgage/)과 [담보신탁](/terms/collateral-trust/) 등이 있습니다. 대표 지표가 [LTV](/terms/ltv/)입니다.
-4. 용도: 빌린 돈을 어디에 쓰는지 봅니다. 신청할 때 말한 용도를 계약서나 견적서 등으로 확인하고, 실행한 뒤에는 영수증이나 세금계산서 등으로 실제로 그렇게 썼는지 확인합니다. 예를 들어 가게 재료를 산다고 빌린 사업자금으로 집을 사면 용도와 다르게 쓴 것(용도 외 유용)입니다.
+4. 용도: 빌린 돈을 어디에 쓰는지 봅니다. 신청할 때 말한 용도를 계약서나 견적서 등으로 확인하고, 실행한 뒤에는 영수증이나 세금계산서 등으로 실제로 그렇게 썼는지 확인합니다. 예를 들어 가게 재료를 산다고 빌린 사업자금으로 집을 사면 용도와 다르게 쓴 것(용도 외 유용)입니다. 이런 사실이 드러나면 약정에 따라 남은 돈을 한꺼번에 갚으라는 요구를 받거나 새 대출을 받지 못할 수 있습니다.
 5. 법에서 정한 상한: 한 고객에게 이미 빌려준 돈까지 더해 [신용공여 한도](/terms/credit-limit/)를 넘지 않는지 봅니다.
 
 이런 확인은 저축은행이 알아서 하는 일이 아니라 감독규정에서 정한 일입니다. 감독규정은 저축은행에 다음을 하도록 정합니다.
@@ -50,11 +50,15 @@ flowchart TD
 
 신용상태가 좋아진 고객은 금리를 낮춰 달라고 요구할 수 있습니다([금리인하 요구권](/terms/rate-cut-request/)). 저축은행은 계약하려는 고객에게 이 권리를 알려야 합니다.
 
+회사에 빌려줄 때는 대출이 끝날 때까지 재무 상태를 지키겠다는 약속을 받기도 합니다. 이를 **재무약정**이라고 부릅니다. 예를 들어 "부채비율을 200% 아래로 유지한다"고 약속합니다. 부채비율은 빚을 회사의 자기 돈으로 나눈 값입니다. 빚이 늘어 이 비율이 250%가 되면 약속을 어긴 것이므로, 금리를 올리거나 돈을 일찍 갚으라고 하는 등 약정에서 정한 조치를 합니다.
+
+돈을 빌려주는 대가로 예금이나 보험에 들게 하면 안 됩니다([구속성 예금](/terms/tied-selling/)).
+
 단계마다 함께 나오는 용어입니다.
 
 - 상담: [대출모집인](/terms/loan-broker/)
 - 신청과 심사: [여신거래 안심차단](/terms/loan-block-service/), [신용정보 조회와 동의](/terms/credit-inquiry-consent/), [보증부대출](/terms/guaranteed-loan/), [적합성·적정성 원칙](/terms/suitability/), [실명확인과 고객확인](/terms/customer-verification/)
-- 약정: [전자약정과 전자서명](/terms/electronic-agreement/), [대출 금리](/terms/loan-rate/), [상환 방식](/terms/repayment-method/), [근저당](/terms/floating-mortgage/), [질권](/terms/pledge/), [보증인](/terms/guarantor/), [대출 부대비용](/terms/loan-incidental-costs/), [약관](/terms/terms-and-conditions/), [대리인 거래](/terms/agent-transaction/)
+- 약정: [설명의무와 상품설명서](/terms/duty-to-explain/), [전자약정과 전자서명](/terms/electronic-agreement/), [대출 금리](/terms/loan-rate/), [상환 방식](/terms/repayment-method/), [근저당](/terms/floating-mortgage/), [질권](/terms/pledge/), [보증인](/terms/guarantor/), [대출 부대비용](/terms/loan-incidental-costs/), [약관](/terms/terms-and-conditions/), [대리인 거래](/terms/agent-transaction/)
 - 실행: [기표](/terms/booking/), [대환](/terms/refinancing/)
 - 실행 이후([대출 실행부터 만기까지](/loan/repayment/)): [청약철회권](/terms/withdrawal-right/), [중도상환수수료](/terms/prepayment-fee/), [위법계약해지권](/terms/illegal-contract-termination/)
 
@@ -63,6 +67,7 @@ flowchart TD
 - 단계의 이름과 세부 순서
 - 금액별로 누가 승인하는지, 여신심사위원회에서 어떤 대출을 심사하는지
 - 신용을 평가하는 방법과 승인 기준
+- 재무약정을 맺는 기준과 어겼을 때의 조치
 - 필요한 서류와, 용도를 확인하는 금액 기준과 방법
 
 ## 출처와 확인 상태
@@ -73,6 +78,7 @@ flowchart TD
 - 여신심사위원회의 심사 대상을 위원회 의결로 정한다는 내용: [상호저축은행법 제13조](https://www.law.go.kr/법령/상호저축은행법), [상호저축은행업감독규정 제23조의4](https://www.law.go.kr/행정규칙/상호저축은행업감독규정)
 - 금리인하 요구: [상호저축은행법 제14조의2](https://www.law.go.kr/법령/상호저축은행법)
 - 용도를 확인하는 서류의 종류는 일반적인 설명입니다. 감독규정은 용도를 심사하고 다른 데 쓰지 못하게 할 대책을 마련하라고 정합니다.
+- 용도와 다르게 썼을 때의 불이익과 재무약정은 일반적인 설명입니다. 실제 내용은 약정서에서 확인하세요.
 - 단계 구분과 회사마다 다른 것의 나머지 항목은 일반적인 설명입니다.
 
-검색어: 여신 심사, 심사, 승인, 약정, 실행, 사후 관리, 자금용도, 자금 용도, 용도 확인, 용도 외 유용, 유용
+검색어: 여신 심사, 심사, 승인, 약정, 실행, 사후 관리, 자금용도, 자금 용도, 용도 확인, 용도 외 유용, 유용, 재무약정, 재무비율 유지, 부채비율
