@@ -202,6 +202,7 @@
 | 영업구역과 대출 쏠림 한도 | business-area | 고객별 신용공여 한도(credit-limit)와 구분 |
 | 생계비계좌 | living-expense-account | |
 | 사해행위 취소 | fraudulent-transfer | 법에서는 채권자취소권 |
+| 금융 전산에서 자주 보는 약어 | system-abbreviations | FEP, EAI, MCI, UMS 등을 한 글에서 다룸 |
 
 ## 확인 방법
 

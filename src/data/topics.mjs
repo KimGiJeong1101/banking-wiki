@@ -126,6 +126,7 @@ export const topics = [
       'miscellaneous-deposit', // 별단예금
       'accrued-interest', // 미수이자·미지급이자·선수이자
       'core-banking-system', // 원장과 계정계·정보계
+      'system-abbreviations', // 금융 전산에서 자주 보는 약어
       'internal-control', // 책임자 승인과 내부통제
       'loan-to-deposit-ratio', // 예대율과 유동성비율
       'reserve-assets', // 지급준비자산
