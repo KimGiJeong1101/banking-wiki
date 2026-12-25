@@ -196,6 +196,12 @@
 | 재무제표 | financial-statements | 글 제목은 "재무제표 보는 법" |
 | 공증과 공정증서 | notarial-deed | |
 | 채무인수 | debt-assumption | 채무 상속(debt-inheritance)과 구분 |
+| 예대율과 유동성비율 | loan-to-deposit-ratio | 예대마진(interest-margin)과 구분 |
+| 지급준비자산 | reserve-assets | 은행의 지급준비금과 구분 |
+| 적기시정조치와 경영실태평가 | prompt-corrective-action | |
+| 영업구역과 대출 쏠림 한도 | business-area | 고객별 신용공여 한도(credit-limit)와 구분 |
+| 생계비계좌 | living-expense-account | |
+| 사해행위 취소 | fraudulent-transfer | 법에서는 채권자취소권 |
 
 ## 확인 방법
 

@@ -87,6 +87,7 @@ export const topics = [
       'written-off-loan', // 특수채권과 소각
       'repayment-deferral', // 상환유예
       'notarial-deed', // 공증과 공정증서
+      'fraudulent-transfer', // 사해행위 취소
     ],
   },
   {
@@ -103,6 +104,7 @@ export const topics = [
       'tax-favored-deposit', // 세금 우대 예금
       'cashiers-check', // 자기앞수표와 부도
       'transfer-methods', // 이체 방식과 이체 한도
+      'living-expense-account', // 생계비계좌
     ],
   },
   {
@@ -125,6 +127,10 @@ export const topics = [
       'accrued-interest', // 미수이자·미지급이자·선수이자
       'core-banking-system', // 원장과 계정계·정보계
       'internal-control', // 책임자 승인과 내부통제
+      'loan-to-deposit-ratio', // 예대율과 유동성비율
+      'reserve-assets', // 지급준비자산
+      'prompt-corrective-action', // 적기시정조치와 경영실태평가
+      'business-area', // 영업구역과 대출 쏠림 한도
     ],
   },
   {
