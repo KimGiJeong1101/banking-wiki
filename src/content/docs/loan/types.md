@@ -22,8 +22,8 @@ flowchart TD
 
 | 종류 | 심사에서 중요한 것 | 못 갚으면 |
 |---|---|---|
-| 신용대출 | 소득, [신용평점](/terms/credit-score/) | [지급명령](/terms/payment-order/)이나 소송부터 시작 |
-| 담보대출 | 재산의 가치([담보 평가](/terms/collateral-valuation/), [LTV](/terms/ltv/)), 먼저 잡힌 권리 | 담보를 팔아 돌려받음 |
+| 신용대출 | 소득, [신용평점](/terms/credit-score/) | 먼저 연락해 갚을 방법을 협의하고([채무조정](/terms/debt-adjustment/)), 안 되면 [지급명령](/terms/payment-order/)이나 소송 |
+| 담보대출 | 재산의 가치([담보 평가](/terms/collateral-valuation/), [LTV](/terms/ltv/)), 먼저 잡힌 권리 | 협의가 안 되면 담보를 팔아 돌려받음. 담보가 예금이면 팔지 않고, 돌려줄 예금과 받을 대출금을 서로 지움 |
 | 보증부대출 | 보증을 받을 수 있는 조건 | 보증기관에 청구([대위변제](/terms/subrogation/)) |
 
 담보나 보증이 있어도 고객의 갚을 능력은 심사합니다. 담보는 갚지 못할 때를 위한 대비이지, 처음부터 담보를 팔려고 빌려주는 것이 아니기 때문입니다.
