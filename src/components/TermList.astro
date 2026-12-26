@@ -19,11 +19,11 @@ const key = (text: string) => text.replace(/\s/g, '').toLowerCase();
 
 <term-list>
 	<label for="term-filter">용어 {listed.length}개에서 찾기</label>
-	<input id="term-filter" type="search" placeholder="용어나 뜻으로 찾기 (예: 경매)" autocomplete="off" />
+	<input id="term-filter" type="search" placeholder="용어나 뜻으로 찾기 (예: 경매)" />
 	<ul class="jump">
 		{topics.map((t) => <li><a href={`#${t.id}`} style={`--line: var(--topic-${t.id})`}>{t.label}</a></li>)}
 	</ul>
-	<p class="none" role="status" hidden>찾는 용어가 없습니다. 다른 말로 찾아보거나 위쪽의 전체 검색을 써 보세요.</p>
+	<p class="found" role="status"></p>
 	{topics.map((t) => (
 		<section style={`--line: var(--topic-${t.id})`}>
 			<h2 id={t.id}>{t.label} <span>{t.terms.length}개</span></h2>
@@ -54,10 +54,12 @@ const key = (text: string) => text.replace(/\s/g, '').toLowerCase();
 				item.hidden = !item.dataset.key!.includes(word);
 				if (!item.hidden) shown++;
 			}
+			const total = section.querySelectorAll('li').length;
+			section.querySelector('h2 span')!.textContent = word ? `${shown}개 / 전체 ${total}개` : `${total}개`;
 			section.hidden = shown === 0;
 			found += shown;
 		}
-		list!.querySelector<HTMLElement>('.none')!.hidden = found > 0;
+		list!.querySelector('.found')!.textContent = !word ? '' : found ? `용어 ${found}개를 찾았습니다.` : '찾는 용어가 없습니다. 다른 말로 찾아보거나 위쪽의 전체 검색을 써 보세요.';
 		list!.querySelector<HTMLElement>('.jump')!.hidden = word !== '';
 	};
 	input?.addEventListener('input', filter);

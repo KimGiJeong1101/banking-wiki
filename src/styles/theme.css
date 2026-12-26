@@ -46,6 +46,9 @@
 body { word-break: keep-all; overflow-wrap: anywhere; }
 h1, h2, h3 { text-wrap: balance; }
 
+/* 브라우저 기본 초점 테두리는 어두운 화면에서도 검은색이라 보이지 않는다 */
+:focus-visible { outline: 2px solid var(--sl-color-text-accent); outline-offset: 2px; }
+
 /* 쉽게 말하면 상자 */
 .starlight-aside--tip {
 	--sl-color-asides-text-accent: var(--sl-color-accent-high);

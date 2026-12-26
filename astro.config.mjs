@@ -21,6 +21,8 @@ export default defineConfig({
     mermaid(),
     starlight({
       title: '저축은행 업무 위키',
+      // 흐름도를 그리는 코드가 검색 결과에 나오지 않게 뺀다
+      pagefind: { index: { excludeSelectors: ['pre.mermaid'] } },
       customCss: ['./src/styles/theme.css'],
       components: {
         Head: './src/components/Head.astro',
