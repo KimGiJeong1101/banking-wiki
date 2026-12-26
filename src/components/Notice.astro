@@ -1,0 +1,16 @@
+---
+// 첫 화면은 글 제목 부품을 쓰지 않아서, 첫 화면과 PageTitle.astro에서 각각 부른다
+---
+
+{/* 모든 글에 같은 문장이 있어 검색 결과에 섞이지 않게 뺀다 */}
+<aside class="notice not-content" aria-label="읽기 전 안내" data-pagefind-ignore>
+	<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20.5h20L12 3Z"></path><path d="M12 10v4.5M12 17.5v.01"></path></svg>
+	<p><strong>참고용으로만 봐 주세요.</strong> 공부하며 정리한 글이라 틀리거나 바뀐 내용이 있을 수 있습니다. 실제 업무에서는 법령 원문과 회사 기준을 꼭 확인하세요.</p>
+</aside>
+
+<style>
+	.notice { display: flex; gap: 0.75rem; margin-top: 1rem; padding: 0.875rem 1rem; border: 1px solid var(--topic-ledger); border-radius: 0.625rem; background: var(--highlight); color: var(--sl-color-white); font-size: var(--sl-text-base); line-height: 1.6; }
+	svg { flex: none; }
+	p { margin: 0; }
+	strong { display: block; font-size: var(--sl-text-lg); }
+</style>

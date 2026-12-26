@@ -1,5 +1,6 @@
 ---
 import Default from '@astrojs/starlight/components/PageTitle.astro';
+import Notice from './Notice.astro';
 import { lines } from '../data/route-map.mjs';
 import { topics } from '../data/topics.mjs';
 
@@ -27,6 +28,7 @@ const topic = topics.find((t) => t.terms.some((slug) => id === `terms/${slug}`))
 	</p>
 )}
 <Default />
+<Notice />
 
 <style>
 	.position p { margin: 0; font-size: var(--sl-text-sm); }

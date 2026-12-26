@@ -139,7 +139,6 @@ pre.mermaid :is(.edgeLabel, .edgeLabel p, .labelBkg) { background: var(--surface
 [data-has-hero] .hero :is(h1, .tagline) { margin: 0; text-align: start; }
 [data-has-hero] .hero h1 { font-size: clamp(1.75rem, 4vw, 2.5rem); }
 [data-has-hero] .hero .tagline { margin-top: 0.75rem; font-size: var(--sl-text-lg); }
-.home-notice { color: var(--sl-color-gray-3); font-size: var(--sl-text-sm); }
 /* 노선도가 그림으로 바뀌는 너비부터는 추천 목록이 가까워서 숨긴다 */
 .first-read { display: inline-block; padding: 0.5rem 0; }
 @media (min-width: 50em) { .first-read { display: none; } }
