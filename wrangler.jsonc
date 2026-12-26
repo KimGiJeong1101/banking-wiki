@@ -1,0 +1,9 @@
+{
+  "name": "banking-wiki",
+  "compatibility_date": "2026-12-25",
+  "assets": {
+    "directory": "./dist",
+    // 없는 주소로 들어오면 사이트의 404 화면을 보여 준다
+    "not_found_handling": "404-page"
+  }
+}
