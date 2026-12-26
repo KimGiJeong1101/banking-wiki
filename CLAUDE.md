@@ -27,7 +27,7 @@
 |---|---|
 | `src/data/topics.mjs` | 용어의 주제 묶음. 왼쪽 메뉴와 용어 사전 화면이 함께 쓴다 |
 | `src/data/route-map.mjs` | 업무 단계. 첫 화면의 노선도와 글 위쪽의 현재 위치가 함께 쓴다 |
-| `src/components/` | 첫 화면, 용어 사전, 글 제목에 쓰는 부품. `Head.astro`와 `PageTitle.astro`는 Starlight 기본 부품을 바꾼 것이라, Starlight를 올리면 다시 확인한다 |
+| `src/components/` | 첫 화면, 용어 사전, 글 제목, 왼쪽 메뉴를 숨기는 버튼에 쓰는 부품. `Head.astro`, `PageTitle.astro`, `SiteTitle.astro`는 Starlight 기본 부품을 바꾼 것이라, Starlight를 올리면 다시 확인한다 |
 | `src/styles/theme.css` | 색과 글자 크기. 밝은 화면과 어두운 화면의 색을 함께 고친다 |
 
 ## 다루는 범위

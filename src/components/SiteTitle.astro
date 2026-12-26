@@ -1,0 +1,40 @@
+---
+import Default from '@astrojs/starlight/components/SiteTitle.astro';
+
+const { hasSidebar } = Astro.locals.starlightRoute;
+---
+
+<Default />
+{/* 휴대폰에는 Starlight의 메뉴 버튼이 따로 있어 넓은 화면에서만 보여 준다 */}
+{hasSidebar && (
+	<button type="button" class="menu-toggle sl-hidden md:sl-flex print:hidden" aria-label="왼쪽 메뉴" aria-controls="starlight__sidebar" aria-expanded="true">
+		<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+			<rect x="3" y="4" width="18" height="16" rx="2.5" />
+			<path d="M9 4v16" />
+		</svg>
+	</button>
+)}
+
+<script>
+	const button = document.querySelector<HTMLButtonElement>('.menu-toggle');
+	const root = document.documentElement;
+	const show = () => {
+		const closed = 'menuClosed' in root.dataset;
+		button!.setAttribute('aria-expanded', String(!closed));
+		button!.title = closed ? '왼쪽 메뉴 펼치기' : '왼쪽 메뉴 숨기기';
+	};
+	if (button) {
+		show();
+		button.addEventListener('click', () => {
+			const closed = root.toggleAttribute('data-menu-closed');
+			show();
+			// 브라우저가 저장을 막아도 버튼은 동작한다. 다음 글에서 기억하지 못할 뿐이다
+			try { localStorage.setItem('menu-closed', String(closed)); } catch {}
+		});
+	}
+</script>
+
+<style>
+	.menu-toggle { flex-shrink: 0; align-items: center; justify-content: center; align-self: center; width: 2.25rem; height: 2.25rem; margin-inline-start: 0.5rem; padding: 0; border: 0; border-radius: 0.5rem; background: transparent; color: var(--sl-color-gray-3); cursor: pointer; }
+	.menu-toggle:hover { background: var(--sl-color-gray-6); color: var(--sl-color-white); }
+</style>

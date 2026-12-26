@@ -101,6 +101,12 @@ nav.sidebar a[aria-current='page']:is(:hover, :focus) {
 	color: var(--sl-color-accent-high);
 }
 
+/* 버튼으로 왼쪽 메뉴를 숨긴 상태. display로 숨기면 다시 펼칠 때 메뉴를 보던 위치가 맨 위로 돌아간다 */
+@media (min-width: 50rem) {
+	:root[data-has-sidebar][data-menu-closed] { --sl-content-inline-start: 0rem; }
+	:root[data-has-sidebar][data-menu-closed] .sidebar-pane { visibility: hidden; }
+}
+
 /* 왼쪽 메뉴와 오른쪽 목차의 작은 글자를 한 단계 키운다 */
 @media (min-width: 50em) {
 	nav.sidebar a, starlight-toc a { font-size: 0.9375rem; }

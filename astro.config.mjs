@@ -25,6 +25,7 @@ export default defineConfig({
       components: {
         Head: './src/components/Head.astro',
         PageTitle: './src/components/PageTitle.astro',
+        SiteTitle: './src/components/SiteTitle.astro',
       },
       locales: { root: { label: '한국어', lang: 'ko' } },
       sidebar: [

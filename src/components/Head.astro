@@ -5,3 +5,7 @@ import { Font } from 'astro:assets';
 
 <Default />
 <Font cssVariable="--font-plex" />
+{/* 화면을 그리기 전에 적용해야 글을 옮길 때 닫아 둔 메뉴가 잠깐 보였다 사라지지 않는다 */}
+<script is:inline>
+	try { document.documentElement.toggleAttribute('data-menu-closed', localStorage.getItem('menu-closed') === 'true'); } catch {}
+</script>
