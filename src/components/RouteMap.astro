@@ -65,7 +65,9 @@ const rows = [
 	h2 { margin: 1.5rem 0 0.25rem; font-size: var(--sl-text-xl); color: var(--line); }
 	h2 span { font-size: var(--sl-text-sm); font-weight: 400; color: var(--sl-color-gray-3); }
 	ol { list-style: none; margin: 0; padding: 0; }
-	li { position: relative; margin: 0; padding: 0.35rem 0 0.35rem 2.1rem; }
+	li { position: relative; padding: 0.35rem 0 0.35rem 2.1rem; }
+	/* theme.css가 본문 목록에 넣는 항목 사이 여백을 없애야 노선이 끊기지 않는다 */
+	.lists li { margin: 0; }
 	li::before { content: ''; position: absolute; left: 0.575rem; top: 0; bottom: 0; width: 0.25rem; background: var(--line); }
 	li:first-child::before { top: 50%; }
 	li:last-child::before { bottom: 50%; }
