@@ -2,7 +2,7 @@
 
 저축은행의 여신, 채권 관리, 수신 업무와 용어를 정리한 사이트입니다. 은행 일을 처음 접하는 개발자가 용어와 업무 흐름을 익히려고 만들었습니다. DB 없이 마크다운 파일로 내용을 관리합니다.
 
-사이트 주소: https://banking-wiki.odgwmcsoqw.workers.dev
+사이트 주소: https://banking-wiki.easy-finance.workers.dev
 
 어느 저축은행에서나 통하는 내용만 다룹니다. 회사마다 다른 것은 "회사마다 다른 것"이라고 항목만 적습니다.
 
