@@ -45,13 +45,15 @@ flowchart TD
 | 외부감사법 | 회사의 [재무제표](/terms/financial-statements/)와 외부감사를 받는 회사 |
 | 개인채무자보호법 | [기한의 이익 상실](/terms/acceleration/) 통지, [추심](/terms/debt-collection/) 횟수, [채무조정](/terms/debt-adjustment/), [채권 매각](/terms/loan-sale/), [추심 위탁](/terms/collection-outsourcing/) |
 | 채권추심법 | 추심할 때 하면 안 되는 일, [빚을 증명하는 서류](/terms/certificate-issuance/) 발급 |
-| 신용정보법 | [신용정보 조회와 동의](/terms/credit-inquiry-consent/), [신용평점](/terms/credit-score/)과 고객의 권리, [연체정보 등록](/terms/delinquency-record/) |
+| 신용정보법 | [신용정보 조회와 동의](/terms/credit-inquiry-consent/), [개인정보 분리 보관과 파기](/terms/data-retention/), [신용평점](/terms/credit-score/)과 고객의 권리, [연체정보 등록](/terms/delinquency-record/) |
 | 서민금융법 | [신용회복위원회 채무조정](/terms/ccrs-debt-adjustment/), 서민금융진흥원의 [보증](/terms/guaranteed-loan/) |
 | 보증인보호법 | 호의로 선 [보증인](/terms/guarantor/)의 보호 |
 | 민법, 상법 | [근저당](/terms/floating-mortgage/), [질권](/terms/pledge/), [변제충당](/terms/payment-application/), [대위변제](/terms/subrogation/), [소멸시효](/terms/statute-of-limitations/), [채무 상속](/terms/debt-inheritance/), [채무인수](/terms/debt-assumption/), [사해행위 취소](/terms/fraudulent-transfer/) |
 | 어음법 | [어음할인](/terms/bill-discount/) |
 | 전자서명법, 전자문서법 | [전자약정과 전자서명](/terms/electronic-agreement/)의 효력 |
 | 여신전문금융업법 | [카드론, 할부, 리스](/terms/card-and-installment-finance/)의 뜻과 할 수 있는 회사 |
+| 온라인투자연계금융업법 | [온투업과 연계투자](/terms/linked-investment/) |
+| 주택공급에 관한 규칙 | 분양받은 집의 [계약금, 중도금, 잔금](/terms/group-loan/)을 받는 때 |
 | 특정동산저당법 | [자동차](/terms/auto-secured-loan/)에 잡는 저당권 |
 | 주택임대차보호법 | [세입자의 보증금](/terms/collateral-valuation/) 보호, [전세](/terms/jeonse-loan/) |
 | 민사소송법, 소송촉진법 | [지급명령](/terms/payment-order/) |
@@ -142,6 +144,7 @@ flowchart TD
 | [전자금융거래 기록](/terms/electronic-financial-transactions/) 보관 | 한 건에 1만 원을 넘는 거래, 접속 기록, 신청과 조건 변경은 5년. 1만 원 이하인 거래와 거래 승인 기록은 1년 |
 | [전자금융거래 오류](/terms/electronic-financial-transactions/) 처리 결과 알림 | 고객이 요구한 날, 또는 금융회사가 스스로 오류를 안 날부터 2주 안 |
 | [개인정보 유출](/terms/personal-information-protection/) 통지 | 알게 된 때부터 72시간 안. 정해진 경우에는 유출 가능성만 있어도 알림 |
+| [거래가 끝난 고객의 신용정보](/terms/data-retention/) | 3개월 안에 따로 떼어 두고, 최장 5년 안에 지움 |
 | [거래 내용을 제공한 사실](/terms/financial-secrecy/) 통보 | 제공한 날부터 10일 안 |
 | [수표](/terms/cashiers-check/)를 은행에 내는 기간 | 발행일부터 10일 안 |
 | [약관](/terms/terms-and-conditions/)을 만들거나 바꾼 뒤 보고 | 10일 안. 정해진 경우에는 미리 신고 |
@@ -173,7 +176,7 @@ flowchart TD
 
 ## 출처와 확인 상태
 
-2026년 12월 25일에 확인했고, 12월 26일에 일부를 다시 확인했습니다. 조문 번호는 연결된 각 글의 "출처와 확인 상태"에도 있습니다.
+2026년 12월 25일에 확인했고, 12월 26일과 27일에 일부를 다시 확인했습니다. 조문 번호는 연결된 각 글의 "출처와 확인 상태"에도 있습니다.
 
 - 업무 전체: [상호저축은행법 제11조, 제12조, 제14조의2, 제18조의3](https://www.law.go.kr/법령/상호저축은행법), [상호저축은행업감독규정 제36조, 제38조, 제44조](https://www.law.go.kr/행정규칙/상호저축은행업감독규정), [감독규정 별표 5](https://www.law.go.kr/LSW/flDownload.do?flSeq=169812717) (2026년 1월 2일 개정본), LTV의 현재 비율은 [금융위원회 보도자료](https://www.fsc.go.kr/no010101/87222) (2026년 6월 30일), [금융소비자보호법 제17~21조, 제36조, 제39조, 제42조, 제46조, 제47조](https://www.law.go.kr/법령/금융소비자보호에관한법률), [금융실명법 제3조, 제4조, 제4조의2](https://www.law.go.kr/법령/금융실명거래및비밀보장에관한법률), [특정금융정보법 제4조, 제4조의2, 제5조의2](https://www.law.go.kr/법령/특정금융거래정보의보고및이용등에관한법률), [같은 법 시행령 제8조의2](https://www.law.go.kr/법령/특정금융거래정보의보고및이용등에관한법률시행령)
 - 약관, 대리인, 수표: [약관규제법 제3조, 제6조](https://www.law.go.kr/법령/약관의규제에관한법률), [민법 제114조, 제130조](https://www.law.go.kr/법령/민법), [수표법 제29조](https://www.law.go.kr/법령/수표법), [부정수표단속법 제2조](https://www.law.go.kr/법령/부정수표단속법)
@@ -189,6 +192,7 @@ flowchart TD
 - 위법계약해지 기간, 소송을 낼 수 없는 분쟁의 금액: [금융소비자보호법 시행령 제36조, 제38조](https://www.law.go.kr/법령/금융소비자보호에관한법률시행령)
 - 빚을 증명하는 서류: [채권추심법 제5조](https://www.law.go.kr/법령/채권의공정한추심에관한법률)
 - 신용정보 동의, 신용평점과 보증: [신용정보법 제32조, 제36조, 제36조의2, 제39조](https://www.law.go.kr/법령/신용정보의이용및보호에관한법률), [보증인보호법 제4조, 제5조, 제7조](https://www.law.go.kr/법령/보증인보호를위한특별법)
+- 신용정보 분리 보관, 연계투자, 분양 대금: [신용정보법 제20조의2](https://www.law.go.kr/법령/신용정보의이용및보호에관한법률), [신용정보업감독규정 제22조의3](https://www.law.go.kr/행정규칙/신용정보업감독규정), [온라인투자연계금융업법 제35조](https://www.law.go.kr/법령/온라인투자연계금융업및이용자보호에관한법률), [주택공급에 관한 규칙 제60조](https://www.law.go.kr/법령/주택공급에관한규칙)
 - 전자서명, 할부와 리스, 자동차, 세입자: [전자서명법 제3조](https://www.law.go.kr/법령/전자서명법), [전자문서법 제4조](https://www.law.go.kr/법령/전자문서및전자거래기본법), [여신전문금융업법 제2조](https://www.law.go.kr/법령/여신전문금융업법), [특정동산저당법 제5조](https://www.law.go.kr/법령/자동차등특정동산저당법), [주택임대차보호법 제3조, 제3조의2](https://www.law.go.kr/법령/주택임대차보호법)
 - 연체와 추심: [개인채무자보호법 제3조, 제6~8조, 제10조, 제11조, 제16조, 제25조, 제35조](https://www.law.go.kr/법령/개인금융채권의관리및개인금융채무자의보호에관한법률), [같은 법 시행령 제4조, 제7조](https://www.law.go.kr/법령/개인금융채권의관리및개인금융채무자의보호에관한법률시행령)
 - 연체정보, 신용회복위원회: [신용정보법 시행령 제30조의3](https://www.law.go.kr/법령/신용정보의이용및보호에관한법률시행령), 신용회복위원회의 [채무조정 제도 비교](https://www.ccrs.or.kr/cms/com/index.do?MENU_ID=490)
@@ -198,4 +202,4 @@ flowchart TD
 - 법의 층 구분, 부칙 설명과 회사마다 다른 것은 일반적인 설명입니다.
 - 이 사이트에서 다룬 법만 모았습니다. 업무와 관련 있지만 다루지 않은 법도 있습니다.
 
-검색어: 법, 법률, 규제, 규정, 감독규정, 시행령, 시행세칙, 부칙, 상호저축은행법, 저축은행법, 금소법, 금융소비자보호법, 개인채무자보호법, 대부업법, 민사집행법, 예금자보호법, 한도, 기준, 숫자, 채권추심법, 어음법, 전자서명법, 여신전문금융업법, 여전법, 특정동산저당법, 주택임대차보호법, 임대차보호법, 신용정보법
+검색어: 법, 법률, 규제, 규정, 감독규정, 시행령, 시행세칙, 부칙, 상호저축은행법, 저축은행법, 금소법, 금융소비자보호법, 개인채무자보호법, 대부업법, 민사집행법, 예금자보호법, 한도, 기준, 숫자, 채권추심법, 어음법, 전자서명법, 여신전문금융업법, 여전법, 특정동산저당법, 주택임대차보호법, 임대차보호법, 신용정보법, 온투업법, 온라인투자연계금융업법

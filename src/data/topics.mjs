@@ -60,6 +60,8 @@ export const topics = [
       'collateral-trust', // 담보신탁
       'financial-statements', // 재무제표 보는 법
       'debt-assumption', // 채무인수
+      'group-loan', // 집단대출과 중도금대출
+      'linked-investment', // 온투업과 연계투자
     ],
   },
   {
@@ -141,6 +143,7 @@ export const topics = [
       'suitability', // 적합성·적정성 원칙
       'customer-verification', // 실명확인과 고객확인
       'personal-information-protection', // 개인정보 보호법
+      'data-retention', // 개인정보 분리 보관과 파기
       'electronic-financial-transactions', // 전자금융거래법
       'financial-secrecy', // 금융거래 비밀보장
       'suspicious-transaction-report', // 의심거래·고액현금거래 보고

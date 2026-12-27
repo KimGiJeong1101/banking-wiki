@@ -40,7 +40,7 @@ sidebar:
 
 ## 관련 업무
 
-[대출 실행부터 만기까지](/loan/repayment/)
+[대출 실행부터 만기까지](/loan/repayment/), [개인정보 분리 보관과 파기](/terms/data-retention/)
 
 ## 출처와 확인 상태
 

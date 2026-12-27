@@ -203,6 +203,9 @@
 | 생계비계좌 | living-expense-account | |
 | 사해행위 취소 | fraudulent-transfer | 법에서는 채권자취소권 |
 | 금융 전산에서 자주 보는 약어 | system-abbreviations | FEP, EAI, MCI, UMS 등을 한 글에서 다룸 |
+| 집단대출과 중도금대출 | group-loan | 잔금대출, 이주비대출 포함 |
+| 온투업과 연계투자 | linked-investment | 법에서는 온라인투자연계금융업 |
+| 개인정보 분리 보관과 파기 | data-retention | 개인정보 보호법(personal-information-protection)과 구분 |
 
 ## 확인 방법
 
