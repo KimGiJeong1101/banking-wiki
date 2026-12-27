@@ -4,6 +4,8 @@ import mermaid from 'astro-mermaid';
 import { topics } from './src/data/topics.mjs';
 
 export default defineConfig({
+  // 검색엔진이 읽는 사이트 지도(sitemap)와 글의 대표 주소를 만들 때 쓴다
+  site: 'https://banking-wiki.easy-finance.workers.dev',
   // 빌드할 때 글꼴을 받아 사이트에 함께 넣는다. 처음 받을 때는 인터넷이 필요하다
   fonts: [
     {
