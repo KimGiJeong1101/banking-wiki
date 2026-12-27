@@ -144,7 +144,7 @@ flowchart TD
 | [전자금융거래 기록](/terms/electronic-financial-transactions/) 보관 | 한 건에 1만 원을 넘는 거래, 접속 기록, 신청과 조건 변경은 5년. 1만 원 이하인 거래와 거래 승인 기록은 1년 |
 | [전자금융거래 오류](/terms/electronic-financial-transactions/) 처리 결과 알림 | 고객이 요구한 날, 또는 금융회사가 스스로 오류를 안 날부터 2주 안 |
 | [개인정보 유출](/terms/personal-information-protection/) 통지 | 알게 된 때부터 72시간 안. 정해진 경우에는 유출 가능성만 있어도 알림 |
-| [거래가 끝난 고객의 신용정보](/terms/data-retention/) | 3개월 안에 따로 떼어 두고, 최장 5년 안에 지움 |
+| [거래가 끝난 고객의 신용정보](/terms/data-retention/) | 꼭 필요하지 않은 정보는 3개월 안에 지움. 꼭 필요한 정보는 3개월 안에 따로 떼어 두고, 예외가 아니면 최장 5년 안에 지움 |
 | [거래 내용을 제공한 사실](/terms/financial-secrecy/) 통보 | 제공한 날부터 10일 안 |
 | [수표](/terms/cashiers-check/)를 은행에 내는 기간 | 발행일부터 10일 안 |
 | [약관](/terms/terms-and-conditions/)을 만들거나 바꾼 뒤 보고 | 10일 안. 정해진 경우에는 미리 신고 |
