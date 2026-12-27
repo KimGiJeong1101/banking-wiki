@@ -89,7 +89,7 @@ sidebar:
 | 신용회복위원회 채무조정 | 신용회복위원회 | 위원회와 협약을 맺은 금융회사들의 빚 |
 | [개인회생](/terms/personal-rehabilitation/), [개인파산](/terms/personal-bankruptcy/) | 법원 | 협약과 상관없이 폭넓게 포함. 개인 사이의 빚도 포함 |
 
-## 회사마다 다른 것
+## 저축은행마다 다를 수 있는 것
 
 조정안에 동의하는 기준, 맡는 부서, 접수 통지를 처리하는 방법은 다를 수 있습니다.
 
@@ -104,12 +104,12 @@ sidebar:
 - 위원회의 설립, 절차, 동의 기준, 합의의 효력, 협약: [서민금융법 제56조, 제71~75조](https://www.law.go.kr/법령/서민의금융생활지원에관한법률) (2026년 9월 29일 시행본)
 - 제도별 조건: 신용회복위원회의 [신속채무조정](https://www.ccrs.or.kr/cms/com/index.do?MENU_ID=520), [사전채무조정](https://www.ccrs.or.kr/cms/com/index.do?MENU_ID=530), [개인워크아웃](https://www.ccrs.or.kr/cms/com/index.do?MENU_ID=1930) 안내
 - 추심 중단과 걸리는 기간: 신용회복위원회의 [채무조정 절차](https://www.ccrs.or.kr/cms/com/index.do?MENU_ID=1720) 안내
-- 실효와 되살리는 방법: 신용회복위원회의 [실효 안내](https://www.ccrs.or.kr/cms/com/index.do?MENU_ID=680), [효력부활 안내](https://www.ccrs.or.kr/cms/com/index.do?MENU_ID=730), [재조정 안내](https://www.ccrs.or.kr/cms/com/index.do?MENU_ID=700). 조정 전의 조건을 남겨 둔다는 내용은 일반적인 설명입니다.
+- 실효와 되살리는 방법: 신용회복위원회의 [실효 안내](https://www.ccrs.or.kr/cms/com/index.do?MENU_ID=680), [효력부활 안내](https://www.ccrs.or.kr/cms/com/index.do?MENU_ID=730), [재조정 안내](https://www.ccrs.or.kr/cms/com/index.do?MENU_ID=700). 조정 전의 조건을 남겨 둔다는 내용은 공식 자료로 확인하지 않은 설명입니다.
 - 새출발기금: 신용회복위원회의 [새출발기금 채무조정 안내](https://cyber.ccrs.or.kr/debt/newbegin/guide.do). 매입형과 중개형의 구분은 이 안내를 바탕으로 쉽게 풀어 쓴 것입니다.
 - 새출발기금의 사업 기간과 신청 기한: 금융위원회의 [2026년 12월 16일 안내](https://www.korea.kr/multi/mediaNewsView.do?newsId=148978094). 새출발기금 홈페이지는 정비 중이라 확인하지 못했습니다.
 - 새로 빌린 원금의 기준은 신용회복위원회 안내에는 "30% 미만", [금융위원회의 2024년 자료](https://www.fsc.go.kr/no010101/83057)에는 "30% 이하"로 적혀 있습니다. 여기서는 신용회복위원회 안내를 따랐습니다.
 - 추심과 매각 금지: [개인채무자보호법 제3조, 제10조, 제14조](https://www.law.go.kr/법령/개인금융채권의관리및개인금융채무자의보호에관한법률) (2026년 1월 2일 시행본)
 - 개인워크아웃에서 갚는 기간은 위원회의 상세 안내에는 최장 8년, [제도 비교 안내](https://www.ccrs.or.kr/cms/com/index.do?MENU_ID=490)에는 최장 10년으로 다르게 적혀 있습니다. 여기서는 상세 안내를 따랐습니다.
-- 용어 비교와 회사마다 다른 것은 일반적인 설명입니다. 예시는 가정한 상황입니다.
+- 용어 비교와 저축은행마다 다를 수 있는 것은 공식 자료로 확인하지 않은 설명입니다. 예시는 가정한 상황입니다.
 
 검색어: 신용회복위원회, 신복위, 채무조정, 신속채무조정, 사전채무조정, 프리워크아웃, 개인워크아웃, 워크아웃, 신용회복, 원금감면, 이자감면, 협약, 새출발기금, 소상공인, 자영업자, 매입형, 중개형, 실효, 효력상실, 효력부활, 재조정
